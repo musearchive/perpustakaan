@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VinnyDiF: S&amp;P 500, Indeks &amp; Semikonduktor</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"n110.jpg": "assets/shared/1d5db406f2b0fdd0.jpg", "n121.jpg": "assets/shared/4ec9c2f67c6f6c5f.jpg", "n127.jpg": "assets/shared/7fb9949c65e4caa8.jpg", "n138.jpg": "assets/shared/031bcd5dee893255.jpg", "n209.jpg": "assets/shared/d839255c7a61479a.jpg", "n216.jpg": "assets/shared/e360e4d34b0c6cf0.jpg", "n235.jpg": "assets/shared/fdad6c1f44728e04.jpg", "n240.jpg": "assets/shared/13b2bc758831428c.jpg", "n242.jpg": "assets/shared/a7bad8197d9131c1.jpg", "n253.jpg": "assets/shared/3494667a2b8cd1e3.jpg"}, ROOT="../", CID="d95df381-f8d2-4c57-8e26-5d5ea5035c32";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./d95df381-f8d2-4c57-8e26-5d5ea5035c32.js", location.href).href);
+</script>
+</body>
+</html>

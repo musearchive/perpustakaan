@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rak Buku Pilihan f15library — Psikologi, Pengembangan Diri &amp; Kebiasaan</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"sheet1.jpg": "assets/shared/f49a3f3690970521.jpg", "sheet2.jpg": "assets/shared/e3eb330e0f1e84da.jpg", "sheet3.jpg": "assets/shared/4370299b921f18d4.jpg", "sheet4.jpg": "assets/shared/802715cb3add9ad9.jpg", "sheet5.jpg": "assets/shared/88b580e631e4a830.jpg", "sheet6.jpg": "assets/shared/8434f5d3e8b52588.jpg"}, ROOT="../", CID="a4a67444-7b3a-46af-aa48-612cbe538582";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./a4a67444-7b3a-46af-aa48-612cbe538582.js", location.href).href);
+</script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VinnyDiF: Ethereum &amp; Chainlink</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"n109.jpg": "assets/shared/ab2b07460b3fd131.jpg", "n117.jpg": "assets/shared/f546ce83650d3172.jpg", "n120.jpg": "assets/shared/1b8aea890c7c7fd7.jpg", "n125.jpg": "assets/shared/bb2a9e8deb0d82b5.jpg", "n126.jpg": "assets/shared/92a7433087f19bdd.jpg", "n134.jpg": "assets/shared/bbfd97a58a394e90.jpg", "n159.jpg": "assets/shared/ae2c6402fadd0950.jpg", "n160.jpg": "assets/shared/7f46c49f0bf46e1a.jpg", "n172.jpg": "assets/shared/d3cbefa9988ec8fa.jpg", "n174.jpg": "assets/shared/fe6d11ec9f3318d6.jpg", "n179.jpg": "assets/shared/522e6cbcbeeb19ce.jpg", "n181.jpg": "assets/shared/5a7301b083a9eeb6.jpg", "n54.jpg": "assets/shared/891e28b2ea820996.jpg", "n62.jpg": "assets/shared/edcf05f20b9c16f3.jpg", "n74.jpg": "assets/shared/65f38bc54fe6d37b.jpg"}, ROOT="../", CID="fc2762d5-3ab0-4f95-a51e-686658834adc";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./fc2762d5-3ab0-4f95-a51e-686658834adc.js", location.href).href);
+</script>
+</body>
+</html>

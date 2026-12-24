@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perpustakaan Animasi Sains, Matematika &amp; Cara Kerja Teknologi (No AI)</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"v_0fh9cgrhq-k.jpg": "assets/shared/f0169a940692f7ae.jpg", "v_3mqye2uun24.jpg": "assets/shared/34e8f9708740a7d1.jpg", "v_9tbxdgcv74c.jpg": "assets/shared/86e84e21f1eb4c9f.jpg", "v_aircaruvnkk.jpg": "assets/shared/28e9c19e1de666db.jpg", "v_cwulq1zse3c.jpg": "assets/shared/6436fd65d3d39731.jpg", "v_dx9cgrzwd-w.jpg": "assets/shared/cc6b46967ef12d7e.jpg", "v_e-p5iftqb98.jpg": "assets/shared/25ca1db06667f3c9.jpg", "v_h6fck_fryai.jpg": "assets/shared/126197d02fa8f887.jpg", "v_kjiuujdpgx0.jpg": "assets/shared/1fd082226f152050.jpg", "v_mk5e_7hoi-k.jpg": "assets/shared/bfa08442dc2c8453.jpg", "v_n5vjsnxpewa.jpg": "assets/shared/7863ec5b4b79ebff.jpg", "v_r6sgwtcmz2k.jpg": "assets/shared/8617040122609cbd.jpg", "v_snhhvqgsmec.jpg": "assets/shared/b5c51cefe5837738.jpg", "v_suiao0eywoe.jpg": "assets/shared/f3cad5fb09db41f2.jpg", "v_thoifuhs6ey.jpg": "assets/shared/2df87a466825ec9b.jpg", "v_uj3_kqki9zo.jpg": "assets/shared/4ee2bb948d218da8.jpg", "v_vfngd3pitai.jpg": "assets/shared/b594febdf29a1440.jpg", "v_womjnionulo.jpg": "assets/shared/a37ffceebd1b26d6.jpg", "v_ynmkadpvo4w.jpg": "assets/shared/ae29fedd412ded4f.jpg", "v_zqgocoubi6s.jpg": "assets/shared/89642970b56d579c.jpg"}, ROOT="../", CID="79ac8970-274a-4e3c-810b-352b1768b5e9";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./79ac8970-274a-4e3c-810b-352b1768b5e9.js", location.href).href);
+</script>
+</body>
+</html>

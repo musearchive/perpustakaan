@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@buzysqw: Altcoin (NEAR, SOL, HYPE, ENA, AKT &amp; lainnya) — Bagian 2: Sorotan terpopuler</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"c272.jpg": "assets/shared/ec5028be4af528ac.jpg", "c276.jpg": "assets/shared/a90b8c1995d9308c.jpg", "c281.jpg": "assets/shared/d2baf268e1785b05.jpg", "c296.jpg": "assets/shared/77f84d9fca6941cb.jpg", "c313.jpg": "assets/shared/54113f9d14a3d323.jpg", "c324.jpg": "assets/shared/2f26a0adde065f5c.jpg", "c327.jpg": "assets/shared/960d3a03bb6a5668.jpg", "c332.jpg": "assets/shared/43e10e726bc43bfd.jpg", "c358.jpg": "assets/shared/fa177bef09751bd4.jpg", "c365.jpg": "assets/shared/593248ef50a3a68f.jpg", "c402.jpg": "assets/shared/f8048ecfc1c5553c.jpg", "c410.jpg": "assets/shared/6808d8acc9e73e24.jpg", "c429.jpg": "assets/shared/c1cf805c8986ffdd.jpg", "c432.jpg": "assets/shared/a63fa9c0c5d3433e.jpg", "c446.jpg": "assets/shared/d1549a558539c942.jpg", "c452.jpg": "assets/shared/dcb069b83ff5fa36.jpg", "c457.jpg": "assets/shared/4d6ebb9fda906476.jpg", "c460.jpg": "assets/shared/d5c7a8ad7022e0ea.jpg", "c468.jpg": "assets/shared/db8d2d8df7e7ebea.jpg", "c482.jpg": "assets/shared/758adb2a212053be.jpg"}, ROOT="../", CID="3769580d-3960-4828-b1ef-4f57194f4b8d";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./3769580d-3960-4828-b1ef-4f57194f4b8d.js", location.href).href);
+</script>
+</body>
+</html>

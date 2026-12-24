@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perpustakaan Video Behavioral Finance &amp; Mental Model (YouTube)</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"v_9m_qk4stcju.jpg": "assets/shared/cba60f88b441916a.jpg", "v__5ecgexloca.jpg": "assets/shared/2c3722e2fd9c3972.jpg", "v_b9xgupqzy38.jpg": "assets/shared/51c1c0968b71fd85.jpg", "v_doqowceanrs.jpg": "assets/shared/4c01741ad9383386.jpg", "v_guv4d1hjkra.jpg": "assets/shared/7464defd857658be.jpg", "v_hzgcovf3yvm.jpg": "assets/shared/780779fee890a7ef.jpg", "v_lplwonpduhi.jpg": "assets/shared/6a21a88cb73a586c.jpg", "v_mhlc7peglgg.jpg": "assets/shared/dd1bcd454a717456.jpg", "v_mscphtii-km.jpg": "assets/shared/ab753b8778391b6f.jpg", "v_nyykrau0xh8.jpg": "assets/shared/1e751ae77f2ac063.jpg", "v_ol18joexlvi.jpg": "assets/shared/a69bd48739cac1a5.jpg", "v_p9wfpvsrtqg.jpg": "assets/shared/447351cb5d83a217.jpg", "v_polmd_wvy-e.jpg": "assets/shared/c008b3d4ed475da8.jpg", "v_rdocpbfiulu.jpg": "assets/shared/e9219a2334d8aefa.jpg", "v_t9lo2fgxwhw.jpg": "assets/shared/960dbecd5065f04f.jpg", "v_tjdcgv9oh4q.jpg": "assets/shared/aabb8c94bd97a48a.jpg", "v_vbx-kulgj1o.jpg": "assets/shared/2342e7f5f49016a5.jpg", "v_vka4w2o61xo.jpg": "assets/shared/6187b9f86c7a8d9d.jpg", "v_w-ck8vxmz9g.jpg": "assets/shared/379a25e5df0d018b.jpg", "v_zb_oapdxcno.jpg": "assets/shared/31cbc81bc4588905.jpg"}, ROOT="../", CID="07c40eb5-aa85-40d3-81b0-8ba67afa1b44";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./07c40eb5-aa85-40d3-81b0-8ba67afa1b44.js", location.href).href);
+</script>
+</body>
+</html>

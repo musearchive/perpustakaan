@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perpustakaan Video Geopolitik &amp; Sejarah Keuangan (YouTube)</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"v_1kfv1td2bqs.jpg": "assets/shared/ba28a2015aaace91.jpg", "v_1kttab9tl6e.jpg": "assets/shared/074dcd291d947a85.jpg", "v_3uyyeb-uera.jpg": "assets/shared/044d8541165047f6.jpg", "v_bor0lfq26ay.jpg": "assets/shared/4c1c957713fc90f7.jpg", "v_dyv0ofu3-fu.jpg": "assets/shared/a4663e628ef79824.jpg", "v_e5qc1ygrmki.jpg": "assets/shared/fcf280b51840e839.jpg", "v_gcqfmwaikyu.jpg": "assets/shared/f217611e02c0ebf0.jpg", "v_gibf6v5uaae.jpg": "assets/shared/d6ab8220a7353187.jpg", "v_ifde5kuuyt0.jpg": "assets/shared/2a55c2a27779e29d.jpg", "v_iibs7bunwxq.jpg": "assets/shared/44821442d5d7b9a1.jpg", "v_jmobz0dgq7m.jpg": "assets/shared/5809082418a49631.jpg", "v_k_zz3239da0.jpg": "assets/shared/fac191c304550f9f.jpg", "v_kod634geyp0.jpg": "assets/shared/dd4988f042b08d0e.jpg", "v_kublgch7pny.jpg": "assets/shared/e8bd50f226f3149b.jpg", "v_qszgkbt4c_s.jpg": "assets/shared/96bd808a9a1145e8.jpg", "v_u1dpwizoiju.jpg": "assets/shared/6754548c5bdb83f3.jpg", "v_vnz0so0lcom.jpg": "assets/shared/8e583b49a1476723.jpg", "v_xby5vewgbd8.jpg": "assets/shared/ce78f1a2c1dd3e00.jpg", "v_xguam0tkmw8.jpg": "assets/shared/92af23220bdd315f.jpg", "v_xmqugsrnbp8.jpg": "assets/shared/473cb97fd8e0738a.jpg"}, ROOT="../", CID="f1370c84-34b6-4a19-8360-bac79b5fb9bf";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./f1370c84-34b6-4a19-8360-bac79b5fb9bf.js", location.href).href);
+</script>
+</body>
+</html>

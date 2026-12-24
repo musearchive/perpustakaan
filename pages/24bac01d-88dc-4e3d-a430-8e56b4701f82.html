@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@buzysqw: Ethereum</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"c1060.jpg": "assets/shared/7cd9bef649e980c8.jpg", "c236.jpg": "assets/shared/07fc253a55aa40cd.jpg", "c247.jpg": "assets/shared/79e5bfb7bc572d21.jpg", "c248.jpg": "assets/shared/81b60617a509cc40.jpg", "c269.jpg": "assets/shared/9dda9f28b3b2463a.jpg", "c280.jpg": "assets/shared/503785d2cc1b836a.jpg", "c284.jpg": "assets/shared/21f4e6d0965a72d4.jpg", "c285.jpg": "assets/shared/214ec98cfcc4d131.jpg", "c287.jpg": "assets/shared/b1d199d00a0cf6d5.jpg", "c288.jpg": "assets/shared/f41cf4a6e504fda8.jpg", "c291.jpg": "assets/shared/48e861849b1140da.jpg", "c292.jpg": "assets/shared/3962306ca3661f86.jpg", "c299.jpg": "assets/shared/7e7b4d2ecf4acff8.jpg", "c300.jpg": "assets/shared/6b97187ab8bb7f18.jpg", "c301.jpg": "assets/shared/cd7e7e820f4bc17d.jpg", "c306.jpg": "assets/shared/dbc4a79c9c2485cc.jpg", "c307.jpg": "assets/shared/001de5107755c968.jpg", "c395.jpg": "assets/shared/0f7ec359392628d5.jpg", "c489.jpg": "assets/shared/269087a331a3ef89.jpg", "c5.jpg": "assets/shared/66e1b5cee2f2f0d7.jpg", "c535.jpg": "assets/shared/eb21ec28818f68ac.jpg", "c539.jpg": "assets/shared/eecf702a78d4288b.jpg", "c549.jpg": "assets/shared/b57516919986c22e.jpg", "c552.jpg": "assets/shared/a70c4e1c43ff9076.jpg", "c558.jpg": "assets/shared/0f645bd86fb8be9d.jpg", "c565.jpg": "assets/shared/f9f6438ad9431b16.jpg", "c567.jpg": "assets/shared/c979108b5143b275.jpg", "c569.jpg": "assets/shared/56de93da7e9eb650.jpg", "c591.jpg": "assets/shared/06c840dd7416c1d2.jpg", "c592.jpg": "assets/shared/6695f127cb68b4fb.jpg", "c596.jpg": "assets/shared/dd6703c8d86fa222.jpg", "c614.jpg": "assets/shared/189f35d7232b40e2.jpg", "c628.jpg": "assets/shared/8398d5a746cf7b50.jpg", "c649.jpg": "assets/shared/cf06dbb52332e730.jpg", "c658.jpg": "assets/shared/7522fc5bfe7ef3ca.jpg", "c660.jpg": "assets/shared/69f688a6d73e1115.jpg", "c684.jpg": "assets/shared/5d86c05b426fad62.jpg", "c812.jpg": "assets/shared/85cdeafc8dafce27.jpg", "c830.jpg": "assets/shared/17584b3d75feca42.jpg", "c879.jpg": "assets/shared/b3395a78b95ca61d.jpg"}, ROOT="../", CID="24bac01d-88dc-4e3d-a430-8e56b4701f82";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./24bac01d-88dc-4e3d-a430-8e56b4701f82.js", location.href).href);
+</script>
+</body>
+</html>

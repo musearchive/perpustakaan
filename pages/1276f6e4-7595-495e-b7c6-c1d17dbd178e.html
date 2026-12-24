@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perpustakaan Video Belajar Trading (YouTube — English)</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"v_2h5rypi6zyo.jpg": "assets/shared/54326a19022fd915.jpg", "v_8lieuoja_gc.jpg": "assets/shared/eac2265462ca5f91.jpg", "v__yvqn6_nkfs.jpg": "assets/shared/d8171bd21e4df2bb.jpg", "v_arlwle9smww.jpg": "assets/shared/f19c79700eb9fc87.jpg", "v_c3krwfj9f8q.jpg": "assets/shared/55623f76bbf8123e.jpg", "v_eynxyokgpng.jpg": "assets/shared/6ffc66afb649de61.jpg", "v_jmoorgtp5xq.jpg": "assets/shared/8e87743cefbc406a.jpg", "v_m4wowgumquc.jpg": "assets/shared/18ae7bd7175734e5.jpg", "v_oixepjo7ros.jpg": "assets/shared/97f493947056c12f.jpg", "v_rf_eqvubklk.jpg": "assets/shared/2807b2714b92f1f1.jpg", "v_slbxm4j3bea.jpg": "assets/shared/338097aa632aeb3e.jpg", "v_tw13n4hll88.jpg": "assets/shared/5b7d1d4104d98ad9.jpg", "v_uu4zqf-x9je.jpg": "assets/shared/aff900872f4a2346.jpg", "v_v21t94-jxey.jpg": "assets/shared/f0a96b8464ccf0ca.jpg", "v_xb4kwuhmhbq.jpg": "assets/shared/f81ce95354c429aa.jpg", "v_xhu5mhuuski.jpg": "assets/shared/c2b6cc6e44082f56.jpg", "v_xogozd7-3gy.jpg": "assets/shared/22b1c66d2983e76f.jpg", "v_y7ivtth5toa.jpg": "assets/shared/fb6ef203d2a542a9.jpg", "v_yuphwmigcu4.jpg": "assets/shared/4b8d4eede5ee5afe.jpg", "v_zudtppjcbba.jpg": "assets/shared/24b006e2b2932439.jpg"}, ROOT="../", CID="1276f6e4-7595-495e-b7c6-c1d17dbd178e";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./1276f6e4-7595-495e-b7c6-c1d17dbd178e.js", location.href).href);
+</script>
+</body>
+</html>

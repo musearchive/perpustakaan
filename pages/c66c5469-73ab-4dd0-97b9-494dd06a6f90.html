@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perpustakaan Video Analisis On-Chain &amp; Riset Crypto (YouTube)</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"v_1jzroe6ehxm.jpg": "assets/shared/cb08fd977ff0e009.jpg", "v_ericgeuiq7y.jpg": "assets/shared/23f365d79d17df58.jpg", "v_fhlci-3xe3s.jpg": "assets/shared/778f7b6f97543872.jpg", "v_ftcaqg7wckg.jpg": "assets/shared/ce35df656d82babd.jpg", "v_hclwdgynazk.jpg": "assets/shared/434459e32ae62b5b.jpg", "v_hxlr5xu0hk4.jpg": "assets/shared/f82944e72d13bbd9.jpg", "v_lt_pb-fso3m.jpg": "assets/shared/0fe448b61de98270.jpg", "v_mpdwkbywjo8.jpg": "assets/shared/4e3265d1a98e17ed.jpg", "v_n0eiyvagwye.jpg": "assets/shared/818a238c677da034.jpg", "v_nsyplbntavu.jpg": "assets/shared/b333dd0e97ff635f.jpg", "v_po2zdq9djem.jpg": "assets/shared/d7aa5b722ceaa171.jpg", "v_qdcqqkptbzs.jpg": "assets/shared/8383f4104658cf2e.jpg", "v_qeiozamkodu.jpg": "assets/shared/70129a6c76cdc79b.jpg", "v_rj8vjwbca-c.jpg": "assets/shared/48f98674c8c5ad38.jpg", "v_sp_deegyuak.jpg": "assets/shared/598e8f5ba6fe1672.jpg", "v_tvw9vkj58lg.jpg": "assets/shared/812e7c14a0eb4c36.jpg", "v_xsjnx9oe_is.jpg": "assets/shared/74920522807129a2.jpg", "v_yop27xcksaw.jpg": "assets/shared/f43ba831f032f185.jpg", "v_zeibjnr6cna.jpg": "assets/shared/d8499cb9fc1a09fd.jpg", "v_zrs1s0_yguw.jpg": "assets/shared/978b86332eb8f79a.jpg"}, ROOT="../", CID="c66c5469-73ab-4dd0-97b9-494dd06a6f90";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./c66c5469-73ab-4dd0-97b9-494dd06a6f90.js", location.href).href);
+</script>
+</body>
+</html>

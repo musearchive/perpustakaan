@@ -1,0 +1,492 @@
+globalThis.__cursorCanvasSourceAnchors={"sourceFile":"source.canvas.tsx"};
+
+
+
+
+
+
+
+
+
+
+
+
+const BASE = "/";
+const LIBRARIES = [
+  // YouTube — Crypto, Keuangan & Makro
+  {
+    title: "Ekonomi Makro (YouTube \xB7 EN)",
+    group: "keuangan",
+    site: "177 video \xB7 60 channel \xB7 The Fed, inflasi, utang global, Lock Stock Finance",
+    date: "5 kategori",
+    href: `./pages/17932e14-0955-4647-85cf-4543b369fdc0.html`,
+    mark: "MK",
+    keywords: "makro ekonomi fed inflasi obligasi resesi dolar geopolitik lock stock finance"
+  },
+  {
+    title: "Trading (YouTube \xB7 EN)",
+    group: "keuangan",
+    site: "171 video \xB7 Price Action, Teknikal, Order Flow/SMC, Manajemen Risiko",
+    date: "5 kategori",
+    href: `./pages/1276f6e4-7595-495e-b7c6-c1d17dbd178e.html`,
+    mark: "TR",
+    keywords: "trading price action teknikal smc order flow swing day crypto forex risiko psikologi"
+  },
+  {
+    title: "Liquidity Pool & Meteora DLMM (YouTube \xB7 ID & EN)",
+    group: "keuangan",
+    site: "159 video \xB7 Meteora DLMM, CLMM Solana, Uniswap v3/v4, Impermanent Loss",
+    date: "5 kategori",
+    href: `./pages/0e6e05a1-61da-4b97-a826-48ec67b6485e.html`,
+    mark: "LP",
+    keywords: "liquidity pool meteora dlmm solana clmm uniswap range fee impermanent loss defi"
+  },
+  {
+    title: "Analisis On-Chain & Riset Crypto (YouTube \xB7 ID & EN)",
+    group: "keuangan",
+    site: "165 video \xB7 90 channel \xB7 Dune Analytics, Wallet Tracking, Tokenomics, Solana/EVM",
+    date: "5 kategori",
+    href: `./pages/c66c5469-73ab-4dd0-97b9-494dd06a6f90.html`,
+    mark: "OC",
+    keywords: "onchain on-chain crypto dune analytics wallet tracking tokenomics solana evm memecoin"
+  },
+  {
+    title: "DeFi Yield Lanjutan & Perps (YouTube \xB7 ID & EN)",
+    group: "keuangan",
+    site: "170 video \xB7 84 channel \xB7 Funding Rate, Pendle, Lending/Looping, Perps DEX",
+    date: "5 kategori",
+    href: `./pages/2fb6df38-b3d6-48b5-a368-3e7c7f813a64.html`,
+    mark: "DF",
+    keywords: "defi yield perps funding rate arbitrage pendle lending looping stablecoin restaking"
+  },
+  {
+    title: "Investasi & Valuasi Aset (YouTube \xB7 ID & EN)",
+    group: "keuangan",
+    site: "170 video \xB7 76 channel \xB7 Laporan Keuangan, DCF, Komoditas, ETF, Value/Growth",
+    date: "5 kategori",
+    href: `./pages/897852be-8b7d-4fe1-8c7c-e6496a29932d.html`,
+    mark: "IN",
+    keywords: "investasi valuasi saham laporan keuangan dcf komoditas emas etf obligasi portofolio"
+  },
+  {
+    title: "Geopolitik & Sejarah Keuangan (YouTube \xB7 ID & EN)",
+    group: "keuangan",
+    site: "175 video \xB7 66 channel \xB7 AS/Tiongkok, Sejarah Uang & Emas, Krisis, Energi",
+    date: "5 kategori",
+    href: `./pages/f1370c84-34b6-4a19-8360-bac79b5fb9bf.html`,
+    mark: "GP",
+    keywords: "geopolitik sejarah keuangan uang emas krisis energi minyak perang dagang semikonduktor"
+  },
+  {
+    title: "Behavioral Finance & Mental Model (YouTube \xB7 ID & EN)",
+    group: "keuangan",
+    site: "167 video \xB7 111 channel \xB7 Bias Kognitif, Probabilitas/EV, Game Theory",
+    date: "5 kategori",
+    href: `./pages/07c40eb5-aa85-40d3-81b0-8ba67afa1b44.html`,
+    mark: "BF",
+    keywords: "behavioral finance psikologi bias kognitif probabilitas expected value game theory mental model"
+  },
+  {
+    title: "NFT, Website Minting, Token & Smart Contract (YouTube \xB7 EN)",
+    group: "keuangan",
+    site: "180 video \xB7 73 channel \xB7 ERC-721/1155, Minting DApp, ERC-20, Solidity Foundry/Hardhat, Solana",
+    date: "5 kategori",
+    href: `./pages/ab7f368b-b563-476d-b24c-9035178e497c.html`,
+    mark: "NF",
+    keywords: "nft minting website dapp web3 token erc20 erc721 smart contract solidity ethereum evm foundry hardhat solana anchor rust metaplex"
+  },
+  // YouTube — AI, Coding & Kreatif
+  {
+    title: "Belajar AI (YouTube \xB7 ID & EN)",
+    group: "ai",
+    site: "166 video \xB7 Video & Iklan AI, Desain/Avatar, Coding/Agent, Otomasi, Dasar LLM",
+    date: "5 kategori",
+    href: `./pages/3f0320b0-63fc-4d73-a04e-ddd8492fd612.html`,
+    mark: "AI",
+    keywords: "belajar ai llm otomasi workflow desain avatar coding agent david alfa sunarna"
+  },
+  {
+    title: "Vibe Coding & Bikin Bot/Produk AI (YouTube \xB7 ID & EN)",
+    group: "ai",
+    site: "170 video \xB7 98 channel \xB7 Cursor, Claude Code, SaaS, Bot Trading/Crypto, n8n/MCP",
+    date: "5 kategori",
+    href: `./pages/cd42d67b-aaa9-44fa-91f2-cd69e7b03ee6.html`,
+    mark: "VC",
+    keywords: "vibe coding cursor claude code windsurf lovable saas bot trading crypto defi n8n mcp langgraph"
+  },
+  {
+    title: "Produksi Video AI (YouTube \xB7 ID & EN)",
+    group: "ai",
+    site: "170 video \xB7 85 channel \xB7 Kling, Veo, Sora, Wan/ComfyUI, Film Pendek, UGC/Avatar",
+    date: "5 kategori",
+    href: `./pages/c8883933-28c9-4359-bbc1-66c35de88dc2.html`,
+    mark: "VD",
+    keywords: "video ai kling veo sora runway hailuo wan comfyui ltx ugc avatar lip-sync dubbing"
+  },
+  {
+    title: "Storytelling, Worldbuilding & Bedah Film/Anime (YouTube \xB7 ID & EN)",
+    group: "ai",
+    site: "169 video \xB7 67 channel \xB7 Struktur Cerita, Karakter, Sinematografi, Anime/Game",
+    date: "5 kategori",
+    href: `./pages/31ab1fd6-386d-46a2-a63c-907293fad1c3.html`,
+    mark: "ST",
+    keywords: "storytelling worldbuilding skenario karakter dialog sinematografi bedah film anime manga game"
+  },
+  {
+    title: "Animasi Sejarah & Edukasi Gambar Asli \u2014 No AI (YouTube \xB7 ID & EN)",
+    group: "ai",
+    site: "180 video \xB7 18 channel \xB7 OverSimplified lengkap, Sejarah Kuno, Stick-Figure, Vektor",
+    date: "5 kategori",
+    href: `./pages/a20d8ea9-1f42-4fda-bb81-943917c426fc.html`,
+    mark: "AN",
+    keywords: "animasi sejarah edukasi oversimplified gambar asli no ai mitologi stick figure vektor whiteboard"
+  },
+  {
+    title: "Animasi Indie, Seri Web & Film Pendek Orisinal \u2014 No AI (YouTube)",
+    group: "ai",
+    site: "180 video \xB7 57 channel \xB7 GLITCH, Alan Becker, Gobelins, Lackadaisy, Indie ID/Asia",
+    date: "5 kategori",
+    href: `./pages/a91c145b-de0d-4e7c-83c0-d81a1cb8a0f0.html`,
+    mark: "ID",
+    keywords: "animasi indie seri web film pendek glitch alan beckers stickman gobelins calarts lackadaisy vernalta tekotok no ai"
+  },
+  {
+    title: "Animasi Sains, Matematika & Cara Kerja Teknologi \u2014 No AI (YouTube \xB7 EN)",
+    group: "ai",
+    site: "175 video \xB7 27 channel \xB7 Kurzgesagt, 3Blue1Brown, TED-Ed, Branch Education, Primer",
+    date: "5 kategori",
+    href: `./pages/79ac8970-274a-4e3c-810b-352b1768b5e9.html`,
+    mark: "SC",
+    keywords: "animasi sains matematika fisika kuantum komputer chip 3d teknologi biologi evolusi kurzgesagt 3blue1brown ted-ed branch education primer no ai"
+  },
+  // Komik, Animasi, Novel & Fanfic Yuri / GL
+  {
+    title: "Rak Manga, Manhwa & Manhua Yuri / GL Pilihan (Murni GL)",
+    group: "gl",
+    site: "209 judul murni GL \xB7 116 Manga/Webtoon, 45 Manhwa & Webtoon, 48 Manhua \xB7 152 Tamat \xB7 link AniList, MangaDex, Dynasty & Mangago",
+    date: "5 kategori",
+    href: `./pages/a48c5a73-22b2-4406-ae00-145d2224a910.html`,
+    mark: "MG",
+    keywords: "manga manhwa manhua webtoon komik yuri gl baihe murni tanpa cowok anilist mangadex dynasty scans mangago"
+  },
+  {
+    title: "Animasi Yuri, Shoujo Ai & GL Pilihan",
+    group: "gl",
+    site: "131 judul/video \xB7 Romansa, Fantasi/Aksi, Film/OVA, Animasi Barat, Donghua/YouTube",
+    date: "5 kategori",
+    href: `./pages/20d9dcfb-146f-416a-a040-b632c33828b9.html`,
+    mark: "YR",
+    keywords: "animasi anime yuri shoujo ai gl romansa fantasi film ova barat donghua youtube 9anime"
+  },
+  {
+    title: "Katalog Novel GL 52shuku (Bahasa Indonesia)",
+    group: "gl",
+    site: "Katalog novel baihe/GL terjemahan sinopsis bahasa Indonesia dari 52shuku",
+    date: "Beranda rak",
+    href: `./pages/8d05c459-f18b-4e15-9cfa-0c3ba1817ef4.html`,
+    mark: "NV",
+    keywords: "novel gl yuri baihe 52shuku indonesia cerita buku"
+  },
+  {
+    title: "Rak Novel GL Mirip \u300A\u9006\u5149[\u91CD\u751F]\u300B (52shuku)",
+    group: "gl",
+    site: "112 novel \xB7 100 novel mirip \u300A\u9006\u5149[\u91CD\u751F]\u300B karya \u592D\u4E0E\u6298 (Sangat Mirip, Rebirth + Dunia Hiburan + Bangkit, Mantan Istri & Tebus Penyesalan) + 11 karya lain \u592D\u4E0E\u6298 \xB7 jumlah halaman, sinopsis lengkap ID & fitur Cari Serupa",
+    date: "Rak khusus",
+    href: `./pages/fbacabcc-0126-48bd-ba2c-3437544fa4d8.html`,
+    mark: "NG",
+    keywords: "novel gl yuri baihe 52shuku niguang \u9006\u5149 rebirth terlahir kembali dunia hiburan aktris mantan istri balikan yao yu zhe \u592D\u4E0E\u6298 cari serupa mirip"
+  },
+  {
+    title: "Mesin Pencari Novel GL Serupa (9.880 Katalog 52shuku)",
+    group: "gl",
+    site: "9.880 novel 52shuku GL \xB7 cari novel serupa dari judul atau URL acuan, atau dari kombinasi 28 genre & trope \xB7 skor % Mirip, jumlah halaman, sinopsis bahasa Indonesia & tautan baca",
+    date: "Mesin pencari",
+    href: `./pages/e889d5d0-95d5-4588-abe0-00c56a6e88f1.html`,
+    mark: "PS",
+    keywords: "mesin pencari novel gl serupa 52shuku 9880 katalog genre trope judul url cari serupa mirip rebirth dunia hiburan indonesia"
+  },
+  {
+    title: "Fanfic Caitlyn \xD7 Vi (AO3)",
+    group: "gl",
+    site: "776 cerita \xB7 Top 50 Terpopuler \xB7 Arcane (single-ship & GL-only)",
+    date: "AO3",
+    href: `./pages/e8d3addb-7fe9-4026-8afb-be6b48d842bd.html`,
+    mark: "CV",
+    keywords: "fanfic ao3 caitlyn vi caitvi arcane gl yuri"
+  },
+  {
+    title: "Fanfic Ei \xD7 Yae Miko (AO3)",
+    group: "gl",
+    site: "154 cerita \xB7 Top 25 Terpopuler \xB7 Genshin Impact (Tamat & Berlanjut)",
+    date: "AO3",
+    href: `./pages/e86dc51f-f942-4858-b294-6c49d8051e54.html`,
+    mark: "EM",
+    keywords: "fanfic ao3 ei miko eimiko yae raiden genshin impact gl yuri"
+  },
+  {
+    title: "Fanfic Keqing \xD7 Ganyu (AO3)",
+    group: "gl",
+    site: "182 cerita \xB7 Top 25 Terpopuler \xB7 Genshin Impact (Tamat & Berlanjut)",
+    date: "AO3",
+    href: `./pages/f8c52268-ff0c-4c1d-add3-fb9637047846.html`,
+    mark: "KG",
+    keywords: "fanfic ao3 keqing ganyu ganqing genshin impact gl yuri"
+  },
+  {
+    title: "Fanfic Homura \xD7 Madoka (FF.net)",
+    group: "gl",
+    site: "Koleksi fanfic pilihan + Top 25 \xB7 Puella Magi Madoka Magica",
+    date: "FF.net",
+    href: `./pages/96151565-8a7e-4f8a-96ab-4c7c219ec05b.html`,
+    mark: "HM",
+    keywords: "fanfic ffnet homura madoka madohomu madoka magica gl yuri"
+  },
+  {
+    title: "Fanfic Shizuru \xD7 Natsuki (FF.net)",
+    group: "gl",
+    site: "Koleksi fanfic pilihan + Top 25 \xB7 Mai-HiME",
+    date: "FF.net",
+    href: `./pages/cf530a0d-3519-4fbf-94f6-22f57c77d27b.html`,
+    mark: "SN",
+    keywords: "fanfic ffnet shizuru natsuki shiznat mai-hime gl yuri"
+  },
+  // Buku, Riset & Simulasi Interaktif
+  {
+    title: "Rak Buku Pilihan f15library.com (Bahasa Indonesia)",
+    group: "riset",
+    site: "1.042 ringkasan buku \xB7 Makroekonomi, Investasi, Keuangan, Bisnis, Geopolitik, Psikologi, Biografi, Fiksi \xB7 lengkap sinopsis ID",
+    date: "9 kategori",
+    href: `./pages/7842b75c-41cb-4bc3-b060-0fe808ddb9b1.html`,
+    mark: "F15",
+    keywords: "buku book summary ringkasan f15 f15library bestseller makro ekonomi investasi trading saham bisnis geopolitik psikologi biografi fiksi sinopsis"
+  },
+  {
+    title: "Riset LP Gacor di X: Akun Terverifikasi & Bedah Strategi Asli",
+    group: "riset",
+    site: "16 akun X + 10 wallet on-chain \xB7 Kerangka anti-LARP, bedah strategi Meteora DLMM & EVM",
+    date: "Laporan riset",
+    href: `./pages/325b071e-7fa3-44eb-8754-2db0163288ae.html`,
+    mark: "LP",
+    keywords: "lp liquidity pool meteora dlmm solana evm uniswap larp profit on-chain strategi bid-ask x twitter"
+  },
+  {
+    title: "Dashboard Chart & Analisis @buzysqw",
+    group: "riset",
+    site: "1.164 gambar chart \xB7 5 tema \xD7 2 bagian (40 chart resolusi penuh/tema) \xB7 arsip 5.221 postingan",
+    date: "Dashboard",
+    href: `./pages/24fe6901-b240-4201-8bd5-3e7d8db018d7.html`,
+    mark: "BZ",
+    keywords: "buzysqw polaris xux bitcoin ethereum altcoin near sol hype saham makro chart dashboard x twitter"
+  },
+  {
+    title: "Dashboard Chart & Analisis @wick_btc",
+    group: "riset",
+    site: "1.898 gambar chart \xB7 7 tema (BTC, ETH, Altcoin, Dominasi, Makro) \xB7 bandingkan berdampingan",
+    date: "Dashboard",
+    href: `./pages/ccdcf4e6-71ae-4e1f-a95f-4538477b7359.html`,
+    mark: "WK",
+    keywords: "wick_btc wick btc bitcoin ethereum altcoin zec hype sol neowave elliott chart dashboard x twitter"
+  },
+  {
+    title: "Dashboard Chart & Analisis @vinnydif",
+    group: "riset",
+    site: "Arsip & perbandingan chart crypto dari X @vinnydif (termasuk halaman Bitcoin)",
+    date: "Dashboard",
+    href: `./pages/292b7644-8208-48d1-b9a4-003d7c9d9899.html`,
+    mark: "VN",
+    keywords: "vinnydif chart bitcoin crypto dashboard x twitter analisis"
+  },
+  {
+    title: "Simulasi Peradaban GENESIS \u2014 Pulau Karang",
+    group: "riset",
+    site: "Simulasi harian gaya Lord of the Flies (diperbarui rutin tiap 08:00 WIB)",
+    date: "Simulasi harian",
+    href: `./pages/f8f925ee-3909-4e33-9891-e2e46ab472b9.html`,
+    mark: "GN",
+    keywords: "genesis pulau karang simulasi peradaban lord of the flies harian"
+  },
+  {
+    title: "Ensiklopedia Pola Trading Lengkap",
+    group: "riset",
+    site: "469 pola \xB7 Elliott Wave, Harmonic, Chart Pattern & statistik Bulkowski, Candlestick, Wyckoff/SMC/ICT, Price Action & Volume, Orderflow & Derivatif Kripto, Market Profile & Al Brooks, Fibonacci/Ichimoku/Gann/P&F, Indikator (MACD, RSI, dll.), Katalog Lengkap Bulkowski \xB7 diagram & sumber tertaut",
+    date: "10 kategori",
+    href: `./pages/2835f961-ad34-46a3-8ecc-06e374ed4eef.html`,
+    mark: "PT",
+    keywords: "ensiklopedia pola trading pattern elliott wave harmonic gartley expanded flat fibonacci ichimoku gann point figure chart pattern candlestick bulkowski wyckoff smc ict price action supply demand volume divergence orderflow footprint cvd market profile tpo al brooks indikator macd rsi bollinger stochastic adx supertrend pivot wyckoff 2.0 tradingwyckoff hukum wyckoff fase order book market buy market sell maker counterparty re-distribusi"
+  },
+  {
+    title: "Pemindai Pola Chart (Harmonic, Elliott Wave & Chart Pattern)",
+    group: "riset",
+    site: "Alat trading/analisis \xB7 upload screenshot lalu tap titik swing, atau scan candle Binance (sampel) / CSV \xB7 Gartley, Bat, Butterfly, Crab, Cypher, Shark, AB=CD, Wave 4, ABC, Wedge, Triangle, H&S",
+    date: "Pemindai",
+    href: `./pages/ace49eb2-97b0-4304-88e0-1206ec2af825.html`,
+    mark: "PP",
+    keywords: "pemindai scanner scan chart pola trading analisis harmonic gartley bat butterfly crab cypher shark abcd elliott wave 4 flat zigzag wedge triangle channel double top head shoulders screenshot csv crypto btc"
+  },
+  {
+    title: "Playbook Konfluensi Multi-Aliran & Manajemen Risiko",
+    group: "riset",
+    site: "Pendamping Ensiklopedia Pola Trading \xB7 kerangka top-down multi-timeframe \xB7 8 resep konfluensi (termasuk ala @JTheretohelp1) \xB7 kalkulator position sizing & risk-reward \xB7 checklist pre-trade \xB7 aturan drawdown",
+    date: "Playbook",
+    href: `./pages/5f04c088-ac16-4322-ab2c-5d7a73e30aed.html`,
+    mark: "PK",
+    keywords: "playbook konfluensi multi aliran manajemen risiko position sizing risk reward expectancy checklist pre-trade drawdown multi timeframe mtf jttheretohelp 7th key"
+  }
+];
+const SECTIONS = [
+  {
+    id: "keuangan",
+    heading: "YouTube \u2014 Crypto, Keuangan & Makro",
+    caption: "9 perpustakaan video kurasi dengan filter bahasa dan catatan topik bahasa Indonesia."
+  },
+  {
+    id: "ai",
+    heading: "YouTube \u2014 AI, Coding & Kreatif",
+    caption: "7 perpustakaan seputar AI, vibe coding, produksi video, storytelling, dan animasi gambar asli."
+  },
+  {
+    id: "gl",
+    heading: "Komik, Animasi, Novel & Fanfic Yuri / GL",
+    caption: "10 rak koleksi manga/manhwa/manhua murni GL, animasi, novel 52shuku (termasuk rak khusus mirip \u300A\u9006\u5149[\u91CD\u751F]\u300B), mesin pencari novel GL serupa untuk seluruh katalog 52shuku, serta fanfic pilihan dari AO3 dan FF.net."
+  },
+  {
+    id: "riset",
+    heading: "Buku, Riset & Simulasi Interaktif",
+    caption: "9 halaman khusus: rak buku f15library.com, riset LP X anti-LARP, analisis chart @buzysqw, @wick_btc, @vinnydif, simulasi harian GENESIS, serta Ensiklopedia Pola Trading Lengkap, Playbook, dan Pemindai Pola Chart."
+  }
+];
+function App() {
+  const [group, setGroup] = useState("semua");
+  const [query, setQuery] = useState("");
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return LIBRARIES.filter((item) => {
+      if (group !== "semua" && item.group !== group) return false;
+      if (!q) return true;
+      return item.title.toLowerCase().includes(q) || item.site.toLowerCase().includes(q) || item.keywords.toLowerCase().includes(q);
+    });
+  }, [group, query]);
+  const counts = useMemo(
+    () => ({
+      semua: LIBRARIES.length,
+      keuangan: LIBRARIES.filter((i) => i.group === "keuangan").length,
+      ai: LIBRARIES.filter((i) => i.group === "ai").length,
+      gl: LIBRARIES.filter((i) => i.group === "gl").length,
+      riset: LIBRARIES.filter((i) => i.group === "riset").length
+    }),
+    []
+  );
+  const visibleSections = useMemo(
+    () => SECTIONS.map((sec) => ({
+      ...sec,
+      items: filtered.filter((item) => item.group === sec.id)
+    })).filter((sec) => sec.items.length > 0),
+    [filtered]
+  );
+  return /* @__PURE__ */ jsxDEV(
+    Page,
+    {
+      title: "Daftar Pustaka Utama",
+      summary: "Indeks satu pintu untuk seluruh 35 perpustakaan YouTube, rak buku, komik, animasi, novel, fanfic, dashboard riset, dan simulasi yang sudah dibuat.",
+      width: "column",
+      children: [
+        /* @__PURE__ */ jsxDEV(Section, { heading: "Cari & Saring Koleksi", children: [
+          /* @__PURE__ */ jsxDEV(
+            Input,
+            {
+              label: "Cari rak atau topik",
+              placeholder: "Ketik misal: makro, meteora, cursor, yuri, caitlyn, oversimplified...",
+              value: query,
+              onChange: (v) => setQuery(v)
+            },
+            void 0,
+            false,
+            {
+              fileName: "source.canvas.tsx",
+              lineNumber: 419,
+              columnNumber: 9
+            },
+            this
+          ),
+          /* @__PURE__ */ jsxDEV(
+            Segmented,
+            {
+              value: group,
+              onChange: (v) => setGroup(v),
+              options: [
+                { value: "semua", label: "Semua", count: counts.semua },
+                { value: "keuangan", label: "Crypto & Makro", count: counts.keuangan },
+                { value: "ai", label: "AI & Kreatif", count: counts.ai },
+                { value: "gl", label: "Yuri & GL", count: counts.gl },
+                { value: "riset", label: "Riset & Simulasi", count: counts.riset }
+              ]
+            },
+            void 0,
+            false,
+            {
+              fileName: "source.canvas.tsx",
+              lineNumber: 425,
+              columnNumber: 9
+            },
+            this
+          ),
+          /* @__PURE__ */ jsxDEV(Text, { children: [
+            "Menampilkan ",
+            filtered.length,
+            " dari ",
+            LIBRARIES.length,
+            " rak. Ketuk kartu mana saja untuk langsung membuka berandanya."
+          ] }, void 0, true, {
+            fileName: "source.canvas.tsx",
+            lineNumber: 436,
+            columnNumber: 9
+          }, this)
+        ] }, void 0, true, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 418,
+          columnNumber: 7
+        }, this),
+        visibleSections.map((sec) => /* @__PURE__ */ jsxDEV(Section, { heading: sec.heading, caption: sec.caption, children: /* @__PURE__ */ jsxDEV(
+          LinkCards,
+          {
+            links: sec.items.map((item) => ({
+              title: item.title,
+              site: item.site,
+              date: item.date,
+              href: item.href,
+              mark: item.mark
+            }))
+          },
+          void 0,
+          false,
+          {
+            fileName: "source.canvas.tsx",
+            lineNumber: 443,
+            columnNumber: 11
+          },
+          this
+        ) }, sec.id, false, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 442,
+          columnNumber: 9
+        }, this)),
+        /* @__PURE__ */ jsxDEV(BackToTop, { label: "Kembali ke atas" }, void 0, false, {
+          fileName: "source.canvas.tsx",
+          lineNumber: 455,
+          columnNumber: 7
+        }, this)
+      ]
+    },
+    void 0,
+    true,
+    {
+      fileName: "source.canvas.tsx",
+      lineNumber: 413,
+      columnNumber: 5
+    },
+    this
+  );
+}
+export {
+  App as default
+};

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@buzysqw: Altcoin (NEAR, SOL, HYPE, ENA, AKT &amp; lainnya)</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"c0.jpg": "assets/shared/dd227b1cbccdfdc5.jpg", "c1.jpg": "assets/shared/8100940142730a98.jpg", "c211.jpg": "assets/shared/a81f6d714b2d1b48.jpg", "c216.jpg": "assets/shared/acfd53a8e8dca4fc.jpg", "c217.jpg": "assets/shared/acb3d372aa15c34b.jpg", "c232.jpg": "assets/shared/dccce7525c39b6fd.jpg", "c233.jpg": "assets/shared/7a0576a0da91e7a1.jpg", "c234.jpg": "assets/shared/330be2a1439fb851.jpg", "c255.jpg": "assets/shared/ba245ad09c320ea0.jpg", "c266.jpg": "assets/shared/e693c6ee717de2b1.jpg", "c267.jpg": "assets/shared/f04d2fce6a4cc0f7.jpg", "c270.jpg": "assets/shared/60f6fdd0a95c4eba.jpg", "c271.jpg": "assets/shared/3a12f272a9548214.jpg", "c272.jpg": "assets/shared/ec5028be4af528ac.jpg", "c276.jpg": "assets/shared/a90b8c1995d9308c.jpg", "c281.jpg": "assets/shared/d2baf268e1785b05.jpg", "c296.jpg": "assets/shared/77f84d9fca6941cb.jpg", "c31.jpg": "assets/shared/3aac7052f85b1487.jpg", "c313.jpg": "assets/shared/54113f9d14a3d323.jpg", "c324.jpg": "assets/shared/2f26a0adde065f5c.jpg", "c327.jpg": "assets/shared/960d3a03bb6a5668.jpg", "c332.jpg": "assets/shared/43e10e726bc43bfd.jpg", "c358.jpg": "assets/shared/fa177bef09751bd4.jpg", "c365.jpg": "assets/shared/593248ef50a3a68f.jpg", "c38.jpg": "assets/shared/d283fcdfea062943.jpg", "c39.jpg": "assets/shared/fe8a54d27f115b14.jpg", "c40.jpg": "assets/shared/7faf53d7291912e3.jpg", "c402.jpg": "assets/shared/f8048ecfc1c5553c.jpg", "c410.jpg": "assets/shared/6808d8acc9e73e24.jpg", "c429.jpg": "assets/shared/c1cf805c8986ffdd.jpg", "c432.jpg": "assets/shared/a63fa9c0c5d3433e.jpg", "c446.jpg": "assets/shared/d1549a558539c942.jpg", "c452.jpg": "assets/shared/dcb069b83ff5fa36.jpg", "c457.jpg": "assets/shared/4d6ebb9fda906476.jpg", "c460.jpg": "assets/shared/d5c7a8ad7022e0ea.jpg", "c468.jpg": "assets/shared/db8d2d8df7e7ebea.jpg", "c482.jpg": "assets/shared/758adb2a212053be.jpg", "c83.jpg": "assets/shared/a4dbec4159610e22.jpg", "c84.jpg": "assets/shared/2d6f978aebaba9f0.jpg", "c85.jpg": "assets/shared/ebd220e9c57acb7f.jpg"}, ROOT="../", CID="9480f026-f861-42ab-9bc5-faa80a52bee8";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./9480f026-f861-42ab-9bc5-faa80a52bee8.js", location.href).href);
+</script>
+</body>
+</html>

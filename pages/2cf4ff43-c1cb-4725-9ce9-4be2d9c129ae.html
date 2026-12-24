@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rak Buku Pilihan f15library — Biografi &amp; Memoar</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"sheet1.jpg": "assets/shared/ce66f182920d8ed1.jpg", "sheet2.jpg": "assets/shared/56a83ee7905a4d2c.jpg", "sheet3.jpg": "assets/shared/f3ddd66b3b36fbf2.jpg", "sheet4.jpg": "assets/shared/d1edae92af8c4100.jpg", "sheet5.jpg": "assets/shared/7bc9d71bab3a93fa.jpg"}, ROOT="../", CID="2cf4ff43-c1cb-4725-9ce9-4be2d9c129ae";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./2cf4ff43-c1cb-4725-9ce9-4be2d9c129ae.js", location.href).href);
+</script>
+</body>
+</html>

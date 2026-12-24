@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perpustakaan Video Liquidity Pool &amp; Meteora DLMM (YouTube)</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"v_1hqtioclajw.jpg": "assets/shared/b9f179ba828137ad.jpg", "v_8xj1msteuu0.jpg": "assets/shared/e0d44ed2d45aa8a7.jpg", "v_9yenegylhwu.jpg": "assets/shared/18ff65e2a00e346f.jpg", "v_b3fd16criqw.jpg": "assets/shared/c3529ec5374adfcd.jpg", "v_cizlhxskrac.jpg": "assets/shared/72702418370cbab4.jpg", "v_clwr1570uqw.jpg": "assets/shared/f004b29de7d255c8.jpg", "v_cnkhpbf_pla.jpg": "assets/shared/66efab0879f986f3.jpg", "v_dubzvig4gh8.jpg": "assets/shared/ad4fd0e2ee2fb4c5.jpg", "v_dvjzcfdo498.jpg": "assets/shared/ac9a319825313138.jpg", "v_ehm-oybmlpm.jpg": "assets/shared/c3c6936e588a0ab2.jpg", "v_f4masjytm2c.jpg": "assets/shared/25875902e57ce19a.jpg", "v_fciijraalgo.jpg": "assets/shared/db59f4ba6fb3c7f9.jpg", "v_gdoqthaetik.jpg": "assets/shared/5f3cf627e74888b6.jpg", "v_hv-enxuet60.jpg": "assets/shared/bf37587eea498c97.jpg", "v_i1h0d5bycmc.jpg": "assets/shared/178c67bcfe9c2a61.jpg", "v_mgildxfy0ek.jpg": "assets/shared/25a778ceb90f86c8.jpg", "v_poe2_xngf3w.jpg": "assets/shared/0d768af1edc02ae4.jpg", "v_qadda8xpv78.jpg": "assets/shared/3e165f240336b787.jpg", "v_qq_vcrtkmdo.jpg": "assets/shared/25d273e412ace242.jpg", "v_yy_w1gfmunk.jpg": "assets/shared/9fd329da8b811769.jpg"}, ROOT="../", CID="0e6e05a1-61da-4b97-a826-48ec67b6485e";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./0e6e05a1-61da-4b97-a826-48ec67b6485e.js", location.href).href);
+</script>
+</body>
+</html>

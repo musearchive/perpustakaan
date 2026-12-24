@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rak Animasi Yuri, Shoujo Ai &amp; GL Pilihan</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"t01.jpg": "assets/shared/9c61e0601789cbbf.jpg", "t02.jpg": "assets/shared/47aa7aa9bdb9deb2.jpg", "t03.jpg": "assets/shared/2fc879948ce1f1d9.jpg", "t04.jpg": "assets/shared/c963a1ba8bdd1553.jpg", "t05.jpg": "assets/shared/a752e8e87f32c8c6.jpg", "t06.jpg": "assets/shared/1cea7d7adb5427e3.jpg", "t07.jpg": "assets/shared/01e11280f4c9f3f8.jpg", "t08.jpg": "assets/shared/33e3f0817685ad32.jpg", "t09.jpg": "assets/shared/d0fc4dfb28fa5439.jpg", "t10.jpg": "assets/shared/8e2367930f96cc3b.jpg", "t11.jpg": "assets/shared/a8d9837f79162889.jpg", "t12.jpg": "assets/shared/dc3e81d09365eb8d.jpg", "t13.jpg": "assets/shared/7c3cb7e20f71a533.jpg", "t14.jpg": "assets/shared/7f3aedf161d2bb89.jpg", "t15.jpg": "assets/shared/f8d2112a8f32e191.jpg", "t16.jpg": "assets/shared/11de5971938d0ab9.jpg", "t17.jpg": "assets/shared/6a479afbac8f735e.jpg", "t18.jpg": "assets/shared/fca7aee422da43fc.jpg", "t19.jpg": "assets/shared/fec396339522f35e.jpg", "t20.jpg": "assets/shared/e887e9b30759c8cd.jpg"}, ROOT="../", CID="20d9dcfb-146f-416a-a040-b632c33828b9";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./20d9dcfb-146f-416a-a040-b632c33828b9.js", location.href).href);
+</script>
+</body>
+</html>

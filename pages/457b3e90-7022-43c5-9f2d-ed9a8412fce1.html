@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@buzysqw: Bitcoin — Bagian 1: Terbaru</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"c10.jpg": "assets/shared/503f1dbec9a44430.jpg", "c11.jpg": "assets/shared/b1cc44d83a046fd7.jpg", "c12.jpg": "assets/shared/685de596e49cfe01.jpg", "c13.jpg": "assets/shared/0747f189161de314.jpg", "c14.jpg": "assets/shared/126270eeead1f1b1.jpg", "c15.jpg": "assets/shared/8e9556f4a6329802.jpg", "c18.jpg": "assets/shared/ff3a378711cd4537.jpg", "c19.jpg": "assets/shared/9b2867aa501e4014.jpg", "c2.jpg": "assets/shared/f51cb47a68f7aad5.jpg", "c25.jpg": "assets/shared/2cc423508cf9acf3.jpg", "c26.jpg": "assets/shared/0c064275fd5fb8a1.jpg", "c27.jpg": "assets/shared/0f0dec92f38ed017.jpg", "c28.jpg": "assets/shared/ed5409d5a6ff25ae.jpg", "c3.jpg": "assets/shared/08a61fbb52637391.jpg", "c32.jpg": "assets/shared/9da7ee57ebd519f9.jpg", "c33.jpg": "assets/shared/26556da3f5c18a3d.jpg", "c37.jpg": "assets/shared/562985fe5dc3108a.jpg", "c4.jpg": "assets/shared/8658e4f6a896d080.jpg", "c8.jpg": "assets/shared/6851038441141159.jpg", "c9.jpg": "assets/shared/9fa5bf9a7e39ec40.jpg"}, ROOT="../", CID="457b3e90-7022-43c5-9f2d-ed9a8412fce1";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./457b3e90-7022-43c5-9f2d-ed9a8412fce1.js", location.href).href);
+</script>
+</body>
+</html>

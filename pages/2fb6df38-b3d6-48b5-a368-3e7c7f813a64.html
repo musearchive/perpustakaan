@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perpustakaan Video DeFi Yield Lanjutan &amp; Perps (YouTube)</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"v_38t-f5fmo0q.jpg": "assets/shared/e9e4f3610c2155dc.jpg", "v_5vw7hx6k5ho.jpg": "assets/shared/4cda882bd7e4f92d.jpg", "v_6qsvcccyyqk.jpg": "assets/shared/4f8a4a462fedf91c.jpg", "v_7f-bxhmz86i.jpg": "assets/shared/d7f4be2497b8f08d.jpg", "v_7srvon0odby.jpg": "assets/shared/9f11a4d5f624a2b9.jpg", "v_atp9er6s73m.jpg": "assets/shared/ad688c29658d53c9.jpg", "v_bumfzppc-yk.jpg": "assets/shared/329fdde2663ae04c.jpg", "v_dqtyruvjwwm.jpg": "assets/shared/6c4a40b30ee4708e.jpg", "v_dtcwssz116a.jpg": "assets/shared/38cca3d2cd8ff81f.jpg", "v_dwf0rcv0szy.jpg": "assets/shared/32a570b0e0c36d03.jpg", "v_e-57_i1hg70.jpg": "assets/shared/1b8de89954b4ce06.jpg", "v_epeyofgc8gg.jpg": "assets/shared/7ca380aa4ad9cfe9.jpg", "v_iceruz7itlc.jpg": "assets/shared/d789517f99400128.jpg", "v_k2a-n4euzbq.jpg": "assets/shared/220c70101a50c335.jpg", "v_kbt44i7-a70.jpg": "assets/shared/341e2b5523a427c3.jpg", "v_okdgq7pt_og.jpg": "assets/shared/386a883cd698e341.jpg", "v_s5qvipsta5o.jpg": "assets/shared/892a16248fa48f7b.jpg", "v_vq_uvak1jpw.jpg": "assets/shared/c0c2b8e1d4398f3f.jpg", "v_wtmxad4hjbq.jpg": "assets/shared/37bc0d5816169f32.jpg", "v_zlpf3txlnps.jpg": "assets/shared/8081d71785d41146.jpg"}, ROOT="../", CID="2fb6df38-b3d6-48b5-a368-3e7c7f813a64";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./2fb6df38-b3d6-48b5-a368-3e7c7f813a64.js", location.href).href);
+</script>
+</body>
+</html>

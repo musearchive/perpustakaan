@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perpustakaan Video Animasi Sejarah &amp; Edukasi Gambar Asli (No AI)</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"v_0zmsmjzc9ea.jpg": "assets/shared/f4c690e09459d4c6.jpg", "v_26eivpcphnq.jpg": "assets/shared/e569d50d18aef3c9.jpg", "v_3mqye2uun24.jpg": "assets/shared/34e8f9708740a7d1.jpg", "v_8qrzcxiodnu.jpg": "assets/shared/22162abfe6ad4d9c.jpg", "v__uk_6vfqwta.jpg": "assets/shared/e14938e4f00297f2.jpg", "v_aagii62-sau.jpg": "assets/shared/e3e4375ca8c17c97.jpg", "v_cqbleas1mmo.jpg": "assets/shared/52841c2cbbe75b36.jpg", "v_dhsqaeam2yc.jpg": "assets/shared/1daa73a57ddd1c3d.jpg", "v_ewlpxw6un28.jpg": "assets/shared/d188877399c692b2.jpg", "v_gzalixcy4pg.jpg": "assets/shared/3a392bea927bc2d5.jpg", "v_i79tpde3t2g.jpg": "assets/shared/4b94227eba9a1e6a.jpg", "v_ihzzsao6ype.jpg": "assets/shared/05a939fa6add336f.jpg", "v_mh5ly4mz15o.jpg": "assets/shared/b7674239f19b59db.jpg", "v_pbcnwmu5ape.jpg": "assets/shared/61ca633e1820808f.jpg", "v_qlq6geihqr8.jpg": "assets/shared/ea9ad19d1e86daac.jpg", "v_tsxmyl7tujg.jpg": "assets/shared/b02eb792817fedd2.jpg", "v_xucn8ux2gbs.jpg": "assets/shared/1ce402d0f92474dc.jpg", "v_yrmowcwdqao.jpg": "assets/shared/57634f5e750be67c.jpg", "v_z3uvnwbmtdy.jpg": "assets/shared/4c028a856ad12e5c.jpg", "v_zqllxbpwkni.jpg": "assets/shared/b062ca476ecd8674.jpg"}, ROOT="../", CID="a20d8ea9-1f42-4fda-bb81-943917c426fc";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./a20d8ea9-1f42-4fda-bb81-943917c426fc.js", location.href).href);
+</script>
+</body>
+</html>

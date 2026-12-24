@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VinnyDiF: Makro: DXY &amp; USDT Dominance</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"n0.jpg": "assets/shared/06ec59639baa540b.jpg", "n101.jpg": "assets/shared/96365e567ca17e35.jpg", "n102.jpg": "assets/shared/41baee7654ab546c.jpg", "n106.jpg": "assets/shared/88ba817e1d540ce4.jpg", "n128.jpg": "assets/shared/19da6abca685ac77.jpg", "n164.jpg": "assets/shared/e9b66c73875e77eb.jpg", "n165.jpg": "assets/shared/69f71b5cb65d2fdd.jpg", "n166.jpg": "assets/shared/76309a79088c8fa4.jpg", "n183.jpg": "assets/shared/8463c1df4cf8810a.jpg", "n184.jpg": "assets/shared/28318f7645862b3c.jpg", "n20.jpg": "assets/shared/c5a4becd49a7cb07.jpg", "n24.jpg": "assets/shared/bb3e52d018a101dc.jpg", "n31.jpg": "assets/shared/951da7cb653727bb.jpg", "n4.jpg": "assets/shared/49f2d8edb4634d26.jpg", "n42.jpg": "assets/shared/dfc6b3f5156fa428.jpg", "n52.jpg": "assets/shared/f556bd50477e6911.jpg", "n8.jpg": "assets/shared/a0a0e6e820d8fcf7.jpg", "n84.jpg": "assets/shared/26528d554d3b1e16.jpg", "n96.jpg": "assets/shared/667d5ed99086f085.jpg"}, ROOT="../", CID="517cd30e-e42f-4bec-b3aa-2caa034b25ae";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./517cd30e-e42f-4bec-b3aa-2caa034b25ae.js", location.href).href);
+</script>
+</body>
+</html>

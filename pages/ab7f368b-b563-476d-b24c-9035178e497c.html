@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perpustakaan YouTube: NFT, Website Minting, Token &amp; Smart Contract (EN)</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"v_-1gb6m39-rm.jpg": "assets/shared/1395daaad103f271.jpg", "v_422hornufku.jpg": "assets/shared/3f20c6064d41cca8.jpg", "v_451v-lblfuo.jpg": "assets/shared/2a78ad455d65fa91.jpg", "v_4dkl5o9lokg.jpg": "assets/shared/2aba71ddcb549a5e.jpg", "v_befuvytfc80.jpg": "assets/shared/28779b6ecd3d4c4a.jpg", "v_cizlhxskrac.jpg": "assets/shared/5ca51174cb22d900.jpg", "v_coq5dg8wm2o.jpg": "assets/shared/62534d1dcfa59b6d.jpg", "v_cqzhnzzomh8.jpg": "assets/shared/3619c612d52c7322.jpg", "v_fkun86bh34m.jpg": "assets/shared/456cba7f8d3bba23.jpg", "v_gymwxujrbjq.jpg": "assets/shared/15f650b22df7e679.jpg", "v_ipwxya-f1uy.jpg": "assets/shared/50b5de6da9704778.jpg", "v_nnqljcjezv0.jpg": "assets/shared/39fd709330ab64fa.jpg", "v_pyaippmhuic.jpg": "assets/shared/bf576647c9e2639f.jpg", "v_q_wk6n9gts8.jpg": "assets/shared/53fc1293bc86adea.jpg", "v_umepbfkp5ri.jpg": "assets/shared/b2556a0a6cdd02e1.jpg", "v_ze2hxtmxfri.jpg": "assets/shared/d9ef68031cca5ac3.jpg"}, ROOT="../", CID="ab7f368b-b563-476d-b24c-9035178e497c";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./ab7f368b-b563-476d-b24c-9035178e497c.js", location.href).href);
+</script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@buzysqw: Saham, Indeks, Dominasi &amp; Makro — Bagian 2: Sorotan terpopuler</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"c240.jpg": "assets/shared/609b24a0a8e5f624.jpg", "c268.jpg": "assets/shared/34e00fcb0f860211.jpg", "c297.jpg": "assets/shared/7d3f969d17d96578.jpg", "c303.jpg": "assets/shared/e0c0cfbd4571ba73.jpg", "c325.jpg": "assets/shared/21677d62f95a3570.jpg", "c378.jpg": "assets/shared/7d4adc13c8912f6e.jpg", "c399.jpg": "assets/shared/b12446f97969acbe.jpg", "c416.jpg": "assets/shared/46b6090f987df09c.jpg", "c465.jpg": "assets/shared/1092fb579b51a324.jpg", "c492.jpg": "assets/shared/846309c95610568d.jpg", "c502.jpg": "assets/shared/2d172d4f4c3cdf60.jpg", "c554.jpg": "assets/shared/be6e936a9d1bc8e3.jpg", "c619.jpg": "assets/shared/873e68857fa7e292.jpg", "c622.jpg": "assets/shared/48e46d4b4f7c2d28.jpg", "c631.jpg": "assets/shared/21ece3a4f04abd75.jpg", "c721.jpg": "assets/shared/426d91df6408bb96.jpg", "c784.jpg": "assets/shared/788089799d663293.jpg", "c919.jpg": "assets/shared/560f4b6d4dc3c84c.jpg", "c963.jpg": "assets/shared/02fae641318701ff.jpg", "c971.jpg": "assets/shared/c9c18c9f4fd4b612.jpg"}, ROOT="../", CID="18285e75-98cb-443d-9828-7d32049cbb58";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./18285e75-98cb-443d-9828-7d32049cbb58.js", location.href).href);
+</script>
+</body>
+</html>

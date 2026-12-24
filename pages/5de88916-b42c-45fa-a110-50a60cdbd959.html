@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@wick_btc: Dominasi, Kapitalisasi &amp; Rasio</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"c01.jpg": "assets/shared/7edc18fcb97c175e.jpg", "c02.jpg": "assets/shared/0537ddfc32db56d7.jpg", "c03.jpg": "assets/shared/8656ff1489a6bcf0.jpg", "c04.jpg": "assets/shared/b85e2af6673fdf4c.jpg", "c05.jpg": "assets/shared/219bcd58261df72a.jpg", "c06.jpg": "assets/shared/e595aea42ea65163.jpg", "c07.jpg": "assets/shared/1fc389e8dffce31d.jpg", "c08.jpg": "assets/shared/93075ac0b256ffaa.jpg", "c09.jpg": "assets/shared/ccb5b93e2b167960.jpg", "c10.jpg": "assets/shared/8c39d757639b387d.jpg", "c11.jpg": "assets/shared/fd5918928583614b.jpg", "c12.jpg": "assets/shared/d472de9d7bc22794.jpg", "c13.jpg": "assets/shared/9a2579c9178b7a1d.jpg", "c14.jpg": "assets/shared/7e209b6cb48d93ab.jpg", "c15.jpg": "assets/shared/3ea53fe043b41383.jpg", "c16.jpg": "assets/shared/c921414c0f602462.jpg", "c17.jpg": "assets/shared/f2692bd798b1bcc8.jpg", "c18.jpg": "assets/shared/3a7b8788fb21b2f4.jpg", "c19.jpg": "assets/shared/42663ee4ebc5dbee.jpg", "dom_1.jpg": "assets/shared/e63a8b144d4ffed1.jpg"}, ROOT="../", CID="5de88916-b42c-45fa-a110-50a60cdbd959";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./5de88916-b42c-45fa-a110-50a60cdbd959.js", location.href).href);
+</script>
+</body>
+</html>

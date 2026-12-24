@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard Chart &amp; Analisis @buzysqw</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"c0.jpg": "assets/shared/dd227b1cbccdfdc5.jpg", "c109.jpg": "assets/shared/7f9e6e391e946e5f.jpg", "c16.jpg": "assets/shared/a7410a1da1450a2e.jpg", "c17.jpg": "assets/shared/3275c1dd43fc06c8.jpg", "c195.jpg": "assets/shared/04fc6727f2389221.jpg", "c2.jpg": "assets/shared/f51cb47a68f7aad5.jpg", "c296.jpg": "assets/shared/77f84d9fca6941cb.jpg", "c299.jpg": "assets/shared/7e7b4d2ecf4acff8.jpg", "c3.jpg": "assets/shared/08a61fbb52637391.jpg", "c306.jpg": "assets/shared/dbc4a79c9c2485cc.jpg", "c32.jpg": "assets/shared/9da7ee57ebd519f9.jpg", "c460.jpg": "assets/shared/d5c7a8ad7022e0ea.jpg", "c468.jpg": "assets/shared/db8d2d8df7e7ebea.jpg", "c55.jpg": "assets/shared/3e2c53d90428def5.jpg", "c57.jpg": "assets/shared/35a8ee72581e6adf.jpg", "c9.jpg": "assets/shared/9fa5bf9a7e39ec40.jpg"}, ROOT="../", CID="24fe6901-b240-4201-8bd5-3e7d8db018d7";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./24fe6901-b240-4201-8bd5-3e7d8db018d7.js", location.href).href);
+</script>
+</body>
+</html>

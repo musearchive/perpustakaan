@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rak Buku Pilihan f15library — Keuangan Pribadi &amp; Membangun Kekayaan</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"sheet1.jpg": "assets/shared/34ef1e0ba9317eb2.jpg", "sheet2.jpg": "assets/shared/d2ddef63ec7ec1cb.jpg", "sheet3.jpg": "assets/shared/3dd34de6fee0c5da.jpg", "sheet4.jpg": "assets/shared/72c70e781359a95d.jpg", "sheet5.jpg": "assets/shared/c555c4dae769cefe.jpg", "sheet6.jpg": "assets/shared/362497086005a7dd.jpg", "sheet7.jpg": "assets/shared/614a00a3a9440b20.jpg"}, ROOT="../", CID="b34df89c-f542-4c74-a1fb-e8df0f2f1147";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./b34df89c-f542-4c74-a1fb-e8df0f2f1147.js", location.href).href);
+</script>
+</body>
+</html>

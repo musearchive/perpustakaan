@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VinnyDiF: Saham: MSTR, TSLA, Big Tech</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"n100.jpg": "assets/shared/fe28dcbe60d578bc.jpg", "n107.jpg": "assets/shared/96f0cc771d4f81f4.jpg", "n113.jpg": "assets/shared/5c4aedf424b86b33.jpg", "n119.jpg": "assets/shared/d3fa8eda28a3c39e.jpg", "n122.jpg": "assets/shared/408b987b238e9e07.jpg", "n136.jpg": "assets/shared/b592dcfd521cddbe.jpg", "n15.jpg": "assets/shared/f59f90a9a06c8886.jpg", "n185.jpg": "assets/shared/3df435e05db6f05b.jpg", "n203.jpg": "assets/shared/212995765c5e0e62.jpg", "n21.jpg": "assets/shared/ed48a23865bc5633.jpg", "n225.jpg": "assets/shared/79a79ff6ca5b415c.jpg", "n229.jpg": "assets/shared/33a16f70f4bf7003.jpg", "n25.jpg": "assets/shared/1b505b6a4ffd8eef.jpg", "n26.jpg": "assets/shared/b071bd8974b8cfa6.jpg", "n61.jpg": "assets/shared/e7d26ed07077b7cb.jpg", "n75.jpg": "assets/shared/9ccfbca59ea30ff1.jpg", "n79.jpg": "assets/shared/81b5d3372651e6e6.jpg", "n81.jpg": "assets/shared/a7f1b791201c7ed7.jpg", "n9.jpg": "assets/shared/b099db72b50ebf20.jpg", "n99.jpg": "assets/shared/f2f81f7e0f87c278.jpg"}, ROOT="../", CID="36509a48-415c-49f1-af04-bc763588eeeb";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./36509a48-415c-49f1-af04-bc763588eeeb.js", location.href).href);
+</script>
+</body>
+</html>

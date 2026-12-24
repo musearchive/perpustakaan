@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@buzysqw: Gambar Lain (kucing, tangkapan layar &amp; meme) — Bagian 1: Terbaru</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"c21.jpg": "assets/shared/4ae86c3e6df8081c.jpg", "c34.jpg": "assets/shared/2cf8fb5a5944ebd7.jpg", "c36.jpg": "assets/shared/aa586265605310ca.jpg", "c510.jpg": "assets/shared/526a2ed8c89b8e80.jpg", "c511.jpg": "assets/shared/bc91d8324d8ccb01.jpg", "c512.jpg": "assets/shared/4e9c0283522a5b47.jpg", "c528.jpg": "assets/shared/3e401f0304240a48.jpg", "c529.jpg": "assets/shared/0216c4154c32ab7c.jpg", "c530.jpg": "assets/shared/b3c99ac9250a80fa.jpg", "c550.jpg": "assets/shared/ff77760264d87f97.jpg", "c556.jpg": "assets/shared/850f266d9428fc2f.jpg", "c577.jpg": "assets/shared/c697eb3f2bb0d797.jpg", "c578.jpg": "assets/shared/70b027c6f3f65927.jpg", "c583.jpg": "assets/shared/c9ab71666904e4c9.jpg", "c584.jpg": "assets/shared/076a290015cb078a.jpg", "c587.jpg": "assets/shared/82c6e00909605b46.jpg", "c6.jpg": "assets/shared/5d5d2c9b191cf3ac.jpg", "c602.jpg": "assets/shared/b3c99ac9250a80fa.jpg", "c603.jpg": "assets/shared/2f148cc2986da4af.jpg", "c7.jpg": "assets/shared/51c38c1a58899b50.jpg"}, ROOT="../", CID="3858fc9d-3e04-436b-9f1b-51034e122d5b";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./3858fc9d-3e04-436b-9f1b-51034e122d5b.js", location.href).href);
+</script>
+</body>
+</html>

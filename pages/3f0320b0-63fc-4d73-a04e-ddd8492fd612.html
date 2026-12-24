@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perpustakaan Video Belajar AI (YouTube)</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"v_226speyzlzs.jpg": "assets/shared/0ed9a4491a4ecb6e.jpg", "v_2hjsvdspwym.jpg": "assets/shared/3afaa58672fcebcd.jpg", "v_3rds6fhfouq.jpg": "assets/shared/792adee42f9b9688.jpg", "v_7xtgnnlpymi.jpg": "assets/shared/722f3d6c346dcb59.jpg", "v_9jirvvijevc.jpg": "assets/shared/025d60ef8233ed6b.jpg", "v_aircaruvnkk.jpg": "assets/shared/a3a741e8048c5062.jpg", "v_avustrl5xs0.jpg": "assets/shared/a4e5409f5f200d5f.jpg", "v_depcxptzyde.jpg": "assets/shared/26f86179b4dfd68f.jpg", "v_efzbwxn5ihg.jpg": "assets/shared/cc2d7609436c583b.jpg", "v_fwots4uxqs4.jpg": "assets/shared/24b855067c470e55.jpg", "v_hvgqulc853y.jpg": "assets/shared/d693ca879c4bc1e7.jpg", "v_iv-5mz_9cpy.jpg": "assets/shared/8d7a74667607b048.jpg", "v_lavvlnmhlkg.jpg": "assets/shared/06d52cd1191b5486.jpg", "v_ntdixaeo3wg.jpg": "assets/shared/5160dcd08ea793ed.jpg", "v_ongecvzni3o.jpg": "assets/shared/0b6f6504539a8978.jpg", "v_ueg-d66kops.jpg": "assets/shared/34439b5009b57125.jpg", "v_v60gfs17qdq.jpg": "assets/shared/20e58a8a3b96d3d5.jpg", "v_wgcpzc76sro.jpg": "assets/shared/b5153f0c8be92135.jpg", "v_ygoouznktzy.jpg": "assets/shared/e0dd136e98cf5093.jpg", "v_ykhzb4ny_i0.jpg": "assets/shared/227834c3058c5d62.jpg"}, ROOT="../", CID="3f0320b0-63fc-4d73-a04e-ddd8492fd612";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./3f0320b0-63fc-4d73-a04e-ddd8492fd612.js", location.href).href);
+</script>
+</body>
+</html>

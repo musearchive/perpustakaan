@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@wick_btc: Altcoin Utama (ZEC, HYPE, SOL, LIGHT, BNB, NEAR)</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"altbesar_1.jpg": "assets/shared/c81494d4dc32dab4.jpg", "altbesar_2.jpg": "assets/shared/a82090bd12afd34f.jpg", "altbesar_3.jpg": "assets/shared/5686d7fd27ede964.jpg", "altbesar_4.jpg": "assets/shared/b468cc4cc6d0b456.jpg", "altbesar_5.jpg": "assets/shared/420f2ea63b917117.jpg", "c01.jpg": "assets/shared/c2c95c757f9938e3.jpg", "c02.jpg": "assets/shared/d699cdb063eb0406.jpg", "c03.jpg": "assets/shared/254085f478597321.jpg", "c04.jpg": "assets/shared/f8fcaea02a0c2ad7.jpg", "c05.jpg": "assets/shared/a754b42376dfd1c5.jpg", "c06.jpg": "assets/shared/2695749299c7e87c.jpg", "c07.jpg": "assets/shared/2e5e1d2761fc3378.jpg", "c08.jpg": "assets/shared/86da44f11fade84e.jpg", "c09.jpg": "assets/shared/f8a02ec215696ada.jpg", "c10.jpg": "assets/shared/183a27846f109580.jpg", "c11.jpg": "assets/shared/563459d9377bbb08.jpg", "c12.jpg": "assets/shared/8ce5e6cba9e14b9c.jpg", "c13.jpg": "assets/shared/ec0b65c272c5017b.jpg", "c14.jpg": "assets/shared/147300ad0919bc6c.jpg", "c15.jpg": "assets/shared/0b54cf50b8cd6122.jpg"}, ROOT="../", CID="d5a9c181-4847-4462-9a1f-2ee4375a2d5b";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./d5a9c181-4847-4462-9a1f-2ee4375a2d5b.js", location.href).href);
+</script>
+</body>
+</html>

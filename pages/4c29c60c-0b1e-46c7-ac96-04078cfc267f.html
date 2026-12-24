@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rak Buku Pilihan f15library — Bisnis, Strategi &amp; Kepemimpinan</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"sheet1.jpg": "assets/shared/8b56474d5e6a8884.jpg", "sheet2.jpg": "assets/shared/266d39bc27c63967.jpg", "sheet3.jpg": "assets/shared/531d14325dbefdc9.jpg", "sheet4.jpg": "assets/shared/b86ad281d0c54969.jpg", "sheet5.jpg": "assets/shared/a4698d8c592c9a86.jpg", "sheet6.jpg": "assets/shared/3d7d181ebfcd4e6c.jpg", "sheet7.jpg": "assets/shared/e170b101f8c96f84.jpg"}, ROOT="../", CID="4c29c60c-0b1e-46c7-ac96-04078cfc267f";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./4c29c60c-0b1e-46c7-ac96-04078cfc267f.js", location.href).href);
+</script>
+</body>
+</html>

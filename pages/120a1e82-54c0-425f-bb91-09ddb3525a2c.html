@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rak Buku Pilihan f15library — Investasi, Pasar Saham &amp; Trading</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"sheet1.jpg": "assets/shared/68e2a44124995a74.jpg", "sheet2.jpg": "assets/shared/c9a07ac307d48c76.jpg", "sheet3.jpg": "assets/shared/678bebb73b51c337.jpg", "sheet4.jpg": "assets/shared/8b7db4df99f63731.jpg", "sheet5.jpg": "assets/shared/fe3b0a70a8e53470.jpg", "sheet6.jpg": "assets/shared/1a951a4626a8d061.jpg"}, ROOT="../", CID="120a1e82-54c0-425f-bb91-09ddb3525a2c";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./120a1e82-54c0-425f-bb91-09ddb3525a2c.js", location.href).href);
+</script>
+</body>
+</html>

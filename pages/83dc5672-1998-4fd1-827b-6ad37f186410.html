@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@buzysqw: Bitcoin — Bagian 2: Sorotan terpopuler</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"c109.jpg": "assets/shared/7f9e6e391e946e5f.jpg", "c111.jpg": "assets/shared/4b3598ed939eacb9.jpg", "c115.jpg": "assets/shared/a5e58ff57a028b92.jpg", "c141.jpg": "assets/shared/0dbf6fe80d122022.jpg", "c170.jpg": "assets/shared/2cc19dc798ff7cc6.jpg", "c192.jpg": "assets/shared/62586a77c528bbd9.jpg", "c218.jpg": "assets/shared/7b15141c6abbc5ef.jpg", "c220.jpg": "assets/shared/18ec99b3e5446db1.jpg", "c42.jpg": "assets/shared/6345c8eb704a0fa5.jpg", "c503.jpg": "assets/shared/8633c23029b7e5f2.jpg", "c52.jpg": "assets/shared/94d8408cf572bead.jpg", "c527.jpg": "assets/shared/ab53b85de6d276b8.jpg", "c544.jpg": "assets/shared/89f23a74bf204f0a.jpg", "c55.jpg": "assets/shared/3e2c53d90428def5.jpg", "c57.jpg": "assets/shared/35a8ee72581e6adf.jpg", "c76.jpg": "assets/shared/048e6c536e6c8ad1.jpg", "c80.jpg": "assets/shared/a854a027bc4b36aa.jpg", "c86.jpg": "assets/shared/4df7f307b3cd5502.jpg", "c95.jpg": "assets/shared/11bb67dc84bf7682.jpg", "c966.jpg": "assets/shared/f0c95b35d2b72163.jpg"}, ROOT="../", CID="83dc5672-1998-4fd1-827b-6ad37f186410";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./83dc5672-1998-4fd1-827b-6ad37f186410.js", location.href).href);
+</script>
+</body>
+</html>

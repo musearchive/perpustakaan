@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard Chart &amp; Analisis @wick_btc</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"h1.jpg": "assets/shared/b5465907a380ab20.jpg", "h10.jpg": "assets/shared/3865b63baea69b72.jpg", "h11.jpg": "assets/shared/b3e190977e1e1734.jpg", "h12.jpg": "assets/shared/eeec456e38769e53.jpg", "h2.jpg": "assets/shared/54ed96323aeafe30.jpg", "h3.jpg": "assets/shared/83c178d5465b8f77.jpg", "h4.jpg": "assets/shared/3801789c27762129.jpg", "h5.jpg": "assets/shared/99c083d6d9007d0c.jpg", "h6.jpg": "assets/shared/f27ce320f3dfa24e.jpg", "h7.jpg": "assets/shared/fa9087adb2db3880.jpg", "h8.jpg": "assets/shared/3d90ff4f7a8c84e5.jpg", "h9.jpg": "assets/shared/15c80dfec596d831.jpg"}, ROOT="../", CID="ccdcf4e6-71ae-4e1f-a95f-4538477b7359";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./ccdcf4e6-71ae-4e1f-a95f-4538477b7359.js", location.href).href);
+</script>
+</body>
+</html>

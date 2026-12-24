@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VinnyDiF: Emas &amp; Perak</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"n103.jpg": "assets/shared/746220b5fb7f189f.jpg", "n118.jpg": "assets/shared/de8d8ea447eb037a.jpg", "n123.jpg": "assets/shared/a22686d87b513780.jpg", "n157.jpg": "assets/shared/a633d2531a01e186.jpg", "n193.jpg": "assets/shared/90c642bcb4f918be.jpg", "n233.jpg": "assets/shared/ebeba71089a31066.jpg", "n243.jpg": "assets/shared/d44a8fd51bad8f5b.jpg", "n77.jpg": "assets/shared/67703cb9469ecf9c.jpg", "n78.jpg": "assets/shared/807a102bbbac5d13.jpg"}, ROOT="../", CID="1165e974-40f0-42f4-bcd3-1528c7411760";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./1165e974-40f0-42f4-bcd3-1528c7411760.js", location.href).href);
+</script>
+</body>
+</html>

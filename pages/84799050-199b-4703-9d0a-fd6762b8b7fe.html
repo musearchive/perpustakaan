@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@wick_btc: Makro, Saham &amp; Komoditas</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"c01.jpg": "assets/shared/1654994e30b2d4cd.jpg", "c02.jpg": "assets/shared/b78455e493ff6a9c.jpg", "c03.jpg": "assets/shared/fa8539d28cb0e7c9.jpg", "c04.jpg": "assets/shared/5542d8a4ab01fd4d.jpg", "c05.jpg": "assets/shared/66193342ab06a246.jpg", "c06.jpg": "assets/shared/4c5fd39c4dda1ecc.jpg", "c07.jpg": "assets/shared/dd074d87f4848bc0.jpg", "c08.jpg": "assets/shared/d115014081eef03e.jpg", "c09.jpg": "assets/shared/4cbdcf1e956f9f64.jpg", "c10.jpg": "assets/shared/8090657dd6746b08.jpg", "c11.jpg": "assets/shared/7ce69b95a568c275.jpg", "c12.jpg": "assets/shared/651c9eb1f357c26e.jpg", "c13.jpg": "assets/shared/fba1b7fb599e654f.jpg", "c14.jpg": "assets/shared/fc60152e9dcbabce.jpg", "c15.jpg": "assets/shared/89c90aedf2c56f05.jpg", "c16.jpg": "assets/shared/acd10f3dc0579784.jpg", "c17.jpg": "assets/shared/ab90de146add4a91.jpg", "c18.jpg": "assets/shared/563a1f193a17ae2d.jpg", "makro_1.jpg": "assets/shared/d8ba9dbd6a836467.jpg", "makro_2.jpg": "assets/shared/598834570dabf26c.jpg"}, ROOT="../", CID="84799050-199b-4703-9d0a-fd6762b8b7fe";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./84799050-199b-4703-9d0a-fd6762b8b7fe.js", location.href).href);
+</script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perpustakaan Animasi Indie, Seri Web &amp; Film Pendek Orisinal (No AI)</title>
+<style>html,body{margin:0;padding:0;min-height:100%}#root{min-height:100vh}</style>
+<script>
+(function(){
+  var ASSETS={"v_4fdqx7geuds.jpg": "assets/shared/d043325b682f8a3a.jpg", "v_9rhffeq2tu4.jpg": "assets/shared/fceeb603872d5689.jpg", "v_b1j6ou4q8ve.jpg": "assets/shared/6e13199bc524b0aa.jpg", "v_el_pchgfjn8.jpg": "assets/shared/719e44264f8f284f.jpg", "v_gsmcrd35ch4.jpg": "assets/shared/26a653695c18f721.jpg", "v_gw_fdxhowp4.jpg": "assets/shared/a9dc8381bf6290fa.jpg", "v_hwaplk_sq3w.jpg": "assets/shared/20ff6fa83835507d.jpg", "v_ic8kszniulw.jpg": "assets/shared/33a3c707390df49e.jpg", "v_jcqnuuq-tee.jpg": "assets/shared/69c9c2a384eb2063.jpg", "v_jubv2xwnwt8.jpg": "assets/shared/260d4f9f1ba10348.jpg", "v_kragqi_8szy.jpg": "assets/shared/8bfeb22314e610b1.jpg", "v_mimfz8mkaho.jpg": "assets/shared/634acbdad7ee0e63.jpg", "v_nxx_9dtv0la.jpg": "assets/shared/5f6b5ece4fa43041.jpg", "v_rpcwak_b3ci.jpg": "assets/shared/fe3fdcbae60e275b.jpg", "v_v_gzgjxqxso.jpg": "assets/shared/741e7269bcba3537.jpg", "v_vffu6fg4yp4.jpg": "assets/shared/ec483e8537fc2143.jpg", "v_vufdd-ql1c0.jpg": "assets/shared/fa0531be060f6410.jpg", "v_wlf1t5nro50.jpg": "assets/shared/9835e8881a1c225e.jpg", "v_xxhsh9nvgyg.jpg": "assets/shared/099b3d9a187b2ce7.jpg", "v_zlmswo0s0e0.jpg": "assets/shared/45b7d381de35787c.jpg"}, ROOT="../", CID="a91c145b-de0d-4e7c-83c0-d81a1cb8a0f0";
+  var st=new Map(); st.set("assets",{});
+  window.__cursorCanvas={state:st};
+  window.__assetsReady=(async function(){
+    var map={};
+    await Promise.all(Object.keys(ASSETS).map(async function(n){
+      try{
+        var r=await fetch(ROOT+ASSETS[n].split("/").map(encodeURIComponent).join("/"));
+        if(!r.ok) return;
+        var b=await r.blob();
+        map[n]=URL.createObjectURL(b);
+      }catch(e){}
+    }));
+    st.set("assets",map);
+    document.dispatchEvent(new CustomEvent("cursor-canvas-state-change",{detail:{channel:"assets"}}));
+  })();
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  await window.__assetsReady;
+  const rt = await import(new URL("../assets/runtime.js", location.href).href);
+  await rt.mountCanvas(new URL("./a91c145b-de0d-4e7c-83c0-d81a1cb8a0f0.js", location.href).href);
+</script>
+</body>
+</html>
