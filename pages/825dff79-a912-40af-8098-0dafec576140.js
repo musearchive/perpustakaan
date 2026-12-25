@@ -197,13 +197,13 @@ const LIBRARIES = [
     keywords: "novel gl yuri baihe 52shuku niguang \u9006\u5149 rebirth terlahir kembali dunia hiburan aktris mantan istri balikan yao yu zhe \u592D\u4E0E\u6298 cari serupa mirip"
   },
   {
-    title: "Mesin Pencari Novel GL Serupa (9.880 Katalog 52shuku)",
+    title: "Mesin Pencari Novel GL Serupa (9.882 Katalog 52shuku)",
     group: "gl",
-    site: "9.880 novel 52shuku GL \xB7 cari novel serupa dari judul atau URL acuan, atau dari kombinasi 28 genre & trope \xB7 skor % Mirip, jumlah halaman, sinopsis bahasa Indonesia & tautan baca",
+    site: "9.882 novel 52shuku GL \xB7 cari novel serupa dari judul atau URL acuan, atau dari kombinasi 28 genre & trope \xB7 skor % Mirip, jumlah halaman, sinopsis bahasa Indonesia & tautan baca",
     date: "Mesin pencari",
     href: `./pages/e889d5d0-95d5-4588-abe0-00c56a6e88f1.html`,
     mark: "PS",
-    keywords: "mesin pencari novel gl serupa 52shuku 9880 katalog genre trope judul url cari serupa mirip rebirth dunia hiburan indonesia"
+    keywords: "mesin pencari novel gl serupa 52shuku 9882 katalog genre trope judul url cari serupa mirip rebirth dunia hiburan indonesia"
   },
   {
     title: "Fanfic Caitlyn \xD7 Vi (AO3)",
