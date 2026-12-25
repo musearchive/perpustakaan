@@ -206,6 +206,15 @@ const LIBRARIES = [
     keywords: "mesin pencari novel gl serupa 52shuku 9882 katalog genre trope judul url cari serupa mirip rebirth dunia hiburan indonesia"
   },
   {
+    title: "Daftar Pustaka · Koleksi Baihe",
+    group: "gl",
+    site: "10.156 judul dalam 117 rak + 5 penjelajah + Favorit Baihe Link (1.978 novel GL favorit dalam 5 rak) · sinopsis panjang bahasa Indonesia & tautan baca 52shuku/NovelUpdates",
+    date: "Beranda koleksi",
+    href: `https://musearchive.github.io/baihe-arsip/`,
+    mark: "BH",
+    keywords: "daftar pustaka koleksi baihe baihe arsip favorit baihe link novel gl yuri tiongkok 52shuku novelupdates trope acak harian paling tebal paling banyak disukai pencari mirip indonesia"
+  },
+  {
     title: "Fanfic Caitlyn \xD7 Vi (AO3)",
     group: "gl",
     site: "776 cerita \xB7 Top 50 Terpopuler \xB7 Arcane (single-ship & GL-only)",
@@ -347,7 +356,7 @@ const SECTIONS = [
   {
     id: "gl",
     heading: "Komik, Animasi, Novel & Fanfic Yuri / GL",
-    caption: "10 rak koleksi manga/manhwa/manhua murni GL, animasi, novel 52shuku (termasuk rak khusus mirip \u300A\u9006\u5149[\u91CD\u751F]\u300B), mesin pencari novel GL serupa untuk seluruh katalog 52shuku, serta fanfic pilihan dari AO3 dan FF.net."
+    caption: "11 rak koleksi manga/manhwa/manhua murni GL, animasi, novel 52shuku (termasuk rak khusus mirip \u300A\u9006\u5149[\u91CD\u751F]\u300B), mesin pencari novel GL serupa untuk seluruh katalog 52shuku, Daftar Pustaka · Koleksi Baihe (10.156 judul dalam 117 rak + 5 penjelajah + Favorit Baihe Link), serta fanfic pilihan dari AO3 dan FF.net."
   },
   {
     id: "riset",
@@ -387,7 +396,7 @@ function App() {
     Page,
     {
       title: "Daftar Pustaka Utama",
-      summary: "Indeks satu pintu untuk seluruh 35 perpustakaan YouTube, rak buku, komik, animasi, novel, fanfic, dashboard riset, dan simulasi yang sudah dibuat.",
+      summary: "Indeks satu pintu untuk seluruh 36 perpustakaan YouTube, rak buku, komik, animasi, novel, fanfic, dashboard riset, dan simulasi yang sudah dibuat.",
       width: "column",
       children: [
         /* @__PURE__ */ jsxDEV(Section, { heading: "Cari & Saring Koleksi", children: [
