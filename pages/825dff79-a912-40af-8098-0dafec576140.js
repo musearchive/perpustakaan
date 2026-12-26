@@ -324,6 +324,15 @@ const LIBRARIES = [
     keywords: "pidato ceramah klasik terbaik speech commencement wisuda kuliah transkrip naskah charlie munger psikologi salah kaprah warren buffett superinvestors steve jobs stanford jeff bezos princeton bill gates harvard richard feynman cargo cult science hamming you and your research david foster wallace this is water randy pausch neil gaiman jk rowling martin luther king i have a dream lincoln gettysburg churchill winston roosevelt kennedy mandela pericles sejarah kepemimpinan sains sastra"
   },
   {
+    title: "Daftar Pustaka Episode Podcast & Wawancara Terbaik",
+    group: "riset",
+    site: "104 episode & wawancara pilihan \xB7 9 podcast (Acquired, Founders, Invest Like the Best, Dwarkesh, Huberman Lab, Lex Fridman, The Knowledge Project, Conversations with Tyler, Tim Ferriss) \xB7 6 kategori \xB7 25 \u2605 Wajib Dengar \xB7 ringkasan & poin utama ID \xB7 tautan episode resmi",
+    date: "104 episode",
+    href: `./pages/9f579780-3a90-44b7-927a-9312b0790e97.html`,
+    mark: "PD",
+    keywords: "podcast wawancara episode terbaik acquired founders david senra invest like the best patrick o'shaughnessy dwarkesh patel huberman lab lex fridman knowledge project shane parrish conversations with tyler tim ferriss bisnis perusahaan investasi pasar modal pendiri biografi ai teknologi sains otak performa sejarah geopolitik cara berpikir wajib dengar"
+  },
+  {
     title: "Daftar Pustaka Sejarah Krisis Keuangan & Gelembung Pasar",
     group: "riset",
     site: "108 esai, kronik sejarah, naskah asli, laporan post-mortem & arsip studi kasus · Gelembung Klasik, 1929 & Abad 20, Krisis Mata Uang, Dot-com & Skandal, 2008 & Hedge Fund, Kripto · 29 ★ Wajib Baca · ringkasan & pelajaran pasar ID · baca langsung online",
@@ -460,7 +469,7 @@ const SECTIONS = [
   {
     id: "riset",
     heading: "Buku, Riset & Simulasi Interaktif",
-    caption: "18 halaman khusus: rak buku f15library.com, Daftar Pustaka Memo & Esai Investor Legendaris, Daftar Pustaka Buku Psikologi, Strategi & Pengambilan Keputusan, Daftar Pustaka Kuliah Umum Universitas Gratis, Daftar Pustaka Pidato & Ceramah Klasik Terbaik, Daftar Pustaka Sejarah Krisis Keuangan & Gelembung Pasar, Daftar Pustaka Esai Trading, Manajemen Risiko & Psikologi Pasar, Daftar Pustaka Esai Panjang Teknologi, AI & Strategi Bisnis, Daftar Pustaka Esai Geopolitik, Ekonomi Makro & Energi, Daftar Pustaka Esai Pengambilan Keputusan & Model Mental, riset LP X anti-LARP, analisis chart @buzysqw, @wick_btc, @vinnydif, simulasi harian GENESIS, serta Ensiklopedia Pola Trading Lengkap, Playbook, dan Pemindai Pola Chart."
+    caption: "19 halaman khusus: rak buku f15library.com, Daftar Pustaka Memo & Esai Investor Legendaris, Daftar Pustaka Buku Psikologi, Strategi & Pengambilan Keputusan, Daftar Pustaka Kuliah Umum Universitas Gratis, Daftar Pustaka Pidato & Ceramah Klasik Terbaik, Daftar Pustaka Episode Podcast & Wawancara Terbaik, Daftar Pustaka Sejarah Krisis Keuangan & Gelembung Pasar, Daftar Pustaka Esai Trading, Manajemen Risiko & Psikologi Pasar, Daftar Pustaka Esai Panjang Teknologi, AI & Strategi Bisnis, Daftar Pustaka Esai Geopolitik, Ekonomi Makro & Energi, Daftar Pustaka Esai Pengambilan Keputusan & Model Mental, riset LP X anti-LARP, analisis chart @buzysqw, @wick_btc, @vinnydif, simulasi harian GENESIS, serta Ensiklopedia Pola Trading Lengkap, Playbook, dan Pemindai Pola Chart."
   }
 ];
 function App() {
