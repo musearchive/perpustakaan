@@ -315,6 +315,15 @@ const LIBRARIES = [
     keywords: "kuliah umum universitas gratis open course ocw mit opencourseware yale stanford harvard nyu stern berkeley damodaran teori permainan game theory ben polak shiller keuangan ekonomi ai machine learning cs229 cs231n cs50 deep learning psikologi sapolsky paul bloom sejarah filsafat keadilan sandel matematika aljabar linear gilbert strang probabilitas fisika walter lewin biologi kuliah terbuka"
   },
   {
+    title: "Daftar Pustaka Pidato & Ceramah Klasik Terbaik",
+    group: "riset",
+    site: "102 naskah lengkap pidato, pidato wisuda, ceramah & kuliah \xB7 76 pembicara (Munger, Buffett, Steve Jobs, Feynman, Hamming, Martin Luther King Jr., Churchill, Lincoln, Mandela, dll.) \xB7 6 tema \xB7 28 \u2605 Wajib Baca \xB7 ringkasan & pesan inti ID \xB7 tautan naskah lengkap",
+    date: "102 pidato",
+    href: `./pages/5d21b6e5-e33a-49f6-ae66-2000c1a670ec.html`,
+    mark: "PC",
+    keywords: "pidato ceramah klasik terbaik speech commencement wisuda kuliah transkrip naskah charlie munger psikologi salah kaprah warren buffett superinvestors steve jobs stanford jeff bezos princeton bill gates harvard richard feynman cargo cult science hamming you and your research david foster wallace this is water randy pausch neil gaiman jk rowling martin luther king i have a dream lincoln gettysburg churchill winston roosevelt kennedy mandela pericles sejarah kepemimpinan sains sastra"
+  },
+  {
     title: "Riset LP Gacor di X: Akun Terverifikasi & Bedah Strategi Asli",
     group: "riset",
     site: "16 akun X + 10 wallet on-chain \xB7 Kerangka anti-LARP, bedah strategi Meteora DLMM & EVM",
@@ -406,7 +415,7 @@ const SECTIONS = [
   {
     id: "riset",
     heading: "Buku, Riset & Simulasi Interaktif",
-    caption: "12 halaman khusus: rak buku f15library.com, Daftar Pustaka Memo & Esai Investor Legendaris, Daftar Pustaka Buku Psikologi, Strategi & Pengambilan Keputusan, Daftar Pustaka Kuliah Umum Universitas Gratis, riset LP X anti-LARP, analisis chart @buzysqw, @wick_btc, @vinnydif, simulasi harian GENESIS, serta Ensiklopedia Pola Trading Lengkap, Playbook, dan Pemindai Pola Chart."
+    caption: "13 halaman khusus: rak buku f15library.com, Daftar Pustaka Memo & Esai Investor Legendaris, Daftar Pustaka Buku Psikologi, Strategi & Pengambilan Keputusan, Daftar Pustaka Kuliah Umum Universitas Gratis, Daftar Pustaka Pidato & Ceramah Klasik Terbaik, riset LP X anti-LARP, analisis chart @buzysqw, @wick_btc, @vinnydif, simulasi harian GENESIS, serta Ensiklopedia Pola Trading Lengkap, Playbook, dan Pemindai Pola Chart."
   }
 ];
 function App() {
