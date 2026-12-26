@@ -233,15 +233,6 @@ const LIBRARIES = [
     keywords: "peringkat profil penulis baihe terpopuler top 100 author favorit produktif halaman trope indonesia"
   },
   {
-    title: "Daftar Bacaan Saya (Wishlist & Favorit)",
-    group: "gl",
-    site: "Rak pribadi otomatis dari semua judul yang kamu tekan Simpan atau Favorit di Koleksi Baihe dan Perpustakaan · tab Wishlist & Favorit, pencarian cepat, dan ekspor cadangan",
-    date: "Rak simpanan",
-    href: `./daftar-bacaan.html`,
-    mark: "DB",
-    keywords: "daftar bacaan saya simpan favorit wishlist bookmark tersimpan pribadi"
-  },
-  {
     title: "Fanfic Caitlyn \xD7 Vi (AO3)",
     group: "gl",
     site: "590 cerita \xB7 Top 50 Favorit \xB7 Arcane (fokus Caitlyn/Vi, murni GL)",
