@@ -288,6 +288,15 @@ const LIBRARIES = [
     keywords: "buku book summary ringkasan f15 f15library bestseller makro ekonomi investasi trading saham bisnis geopolitik psikologi biografi fiksi sinopsis"
   },
   {
+    title: "Daftar Pustaka Memo & Esai Investor Legendaris",
+    group: "riset",
+    site: "128 memo, surat pemegang saham, pidato & esai \xB7 12 penulis (Buffett, Howard Marks, Munger, Nick Sleep, Terry Smith, Morgan Housel, Mauboussin, Paul Graham, Dalio, Bezos, Damodaran, Klarman) \xB7 6 tema \xB7 ringkasan & poin utama ID \xB7 tautan naskah asli",
+    date: "128 naskah",
+    href: `./pages/f199a70a-e648-4ce2-95af-b0273c971b60.html`,
+    mark: "ME",
+    keywords: "memo esai investor legendaris warren buffett surat pemegang saham berkshire howard marks oaktree charlie munger nick sleep nomad terry smith fundsmith morgan housel psychology of money michael mauboussin paul graham ray dalio jeff bezos amazon aswath damodaran seth klarman value investing risiko siklus psikologi alokasi modal compounding kekayaan"
+  },
+  {
     title: "Riset LP Gacor di X: Akun Terverifikasi & Bedah Strategi Asli",
     group: "riset",
     site: "16 akun X + 10 wallet on-chain \xB7 Kerangka anti-LARP, bedah strategi Meteora DLMM & EVM",
@@ -379,7 +388,7 @@ const SECTIONS = [
   {
     id: "riset",
     heading: "Buku, Riset & Simulasi Interaktif",
-    caption: "9 halaman khusus: rak buku f15library.com, riset LP X anti-LARP, analisis chart @buzysqw, @wick_btc, @vinnydif, simulasi harian GENESIS, serta Ensiklopedia Pola Trading Lengkap, Playbook, dan Pemindai Pola Chart."
+    caption: "10 halaman khusus: rak buku f15library.com, Daftar Pustaka Memo & Esai Investor Legendaris, riset LP X anti-LARP, analisis chart @buzysqw, @wick_btc, @vinnydif, simulasi harian GENESIS, serta Ensiklopedia Pola Trading Lengkap, Playbook, dan Pemindai Pola Chart."
   }
 ];
 function App() {
