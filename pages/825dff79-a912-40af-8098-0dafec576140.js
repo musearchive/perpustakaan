@@ -360,6 +360,15 @@ const LIBRARIES = [
     keywords: "esai panjang teknologi ai strategi bisnis paul graham do things that don't scale founder mode ben thompson stratechery aggregation theory bill gates line marc andreessen software is eating the world techno optimist patrick mckenzie patio11 dario amodei machines of loving grace richard sutton bitter lesson andrej karpathy software 2.0 gwern scaling hypothesis tim urban wait but why vannevar bush eugene wei status as a service joel spolsky bret victor naval ravikant startup platform agregator rekayasa perangkat lunak produktivitas ekonomi digital wajib baca"
   },
   {
+    title: "Daftar Pustaka Esai Pengambilan Keputusan & Model Mental",
+    group: "riset",
+    site: "114 esai lengkap yang bisa dibaca penuh · 11 penulis & sumber (Farnam Street/Shane Parrish, Scott Alexander, LessWrong/Eliezer Yudkowsky, Tim Urban/Wait But Why, Derek Sivers, Morgan Housel, James Clear, Cedric Chin/Commoncog, Donella Meadows, Venkatesh Rao, Paul Graham) · 6 tema · 30 ★ Wajib Baca · ringkasan & inti esai ID · tautan esai asli",
+    date: "114 esai",
+    href: `./pages/94f45664-cd96-4bd7-9bcc-3395bbcf3c77.html`,
+    mark: "EM",
+    keywords: "esai pengambilan keputusan model mental probabilitas bias kognitif rasionalitas berpikir sistem insentif produktivitas fokus psikologi sosial dinamika kelompok farnam street shane parrish scott alexander slate star codex astral codex ten lesswrong eliezer yudkowsky tim urban wait but why derek sivers morgan housel james clear cedric chin commoncog donella meadows leverage points venkatesh rao ribbonfarm gervais principle paul graham inversi first principles second order thinking bayes moloch wajib baca"
+  },
+  {
     title: "Riset LP Gacor di X: Akun Terverifikasi & Bedah Strategi Asli",
     group: "riset",
     site: "16 akun X + 10 wallet on-chain \xB7 Kerangka anti-LARP, bedah strategi Meteora DLMM & EVM",
@@ -451,7 +460,7 @@ const SECTIONS = [
   {
     id: "riset",
     heading: "Buku, Riset & Simulasi Interaktif",
-    caption: "17 halaman khusus: rak buku f15library.com, Daftar Pustaka Memo & Esai Investor Legendaris, Daftar Pustaka Buku Psikologi, Strategi & Pengambilan Keputusan, Daftar Pustaka Kuliah Umum Universitas Gratis, Daftar Pustaka Pidato & Ceramah Klasik Terbaik, Daftar Pustaka Sejarah Krisis Keuangan & Gelembung Pasar, Daftar Pustaka Esai Trading, Manajemen Risiko & Psikologi Pasar, Daftar Pustaka Esai Panjang Teknologi, AI & Strategi Bisnis, Daftar Pustaka Esai Geopolitik, Ekonomi Makro & Energi, riset LP X anti-LARP, analisis chart @buzysqw, @wick_btc, @vinnydif, simulasi harian GENESIS, serta Ensiklopedia Pola Trading Lengkap, Playbook, dan Pemindai Pola Chart."
+    caption: "18 halaman khusus: rak buku f15library.com, Daftar Pustaka Memo & Esai Investor Legendaris, Daftar Pustaka Buku Psikologi, Strategi & Pengambilan Keputusan, Daftar Pustaka Kuliah Umum Universitas Gratis, Daftar Pustaka Pidato & Ceramah Klasik Terbaik, Daftar Pustaka Sejarah Krisis Keuangan & Gelembung Pasar, Daftar Pustaka Esai Trading, Manajemen Risiko & Psikologi Pasar, Daftar Pustaka Esai Panjang Teknologi, AI & Strategi Bisnis, Daftar Pustaka Esai Geopolitik, Ekonomi Makro & Energi, Daftar Pustaka Esai Pengambilan Keputusan & Model Mental, riset LP X anti-LARP, analisis chart @buzysqw, @wick_btc, @vinnydif, simulasi harian GENESIS, serta Ensiklopedia Pola Trading Lengkap, Playbook, dan Pemindai Pola Chart."
   }
 ];
 function App() {
