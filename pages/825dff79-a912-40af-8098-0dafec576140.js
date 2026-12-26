@@ -324,6 +324,15 @@ const LIBRARIES = [
     keywords: "pidato ceramah klasik terbaik speech commencement wisuda kuliah transkrip naskah charlie munger psikologi salah kaprah warren buffett superinvestors steve jobs stanford jeff bezos princeton bill gates harvard richard feynman cargo cult science hamming you and your research david foster wallace this is water randy pausch neil gaiman jk rowling martin luther king i have a dream lincoln gettysburg churchill winston roosevelt kennedy mandela pericles sejarah kepemimpinan sains sastra"
   },
   {
+    title: "Daftar Pustaka Sejarah Krisis Keuangan & Gelembung Pasar",
+    group: "riset",
+    site: "108 esai, kronik sejarah, naskah asli, laporan post-mortem & arsip studi kasus · Gelembung Klasik, 1929 & Abad 20, Krisis Mata Uang, Dot-com & Skandal, 2008 & Hedge Fund, Kripto · 29 ★ Wajib Baca · ringkasan & pelajaran pasar ID · baca langsung online",
+    date: "108 naskah",
+    href: `./pages/0f64efff-7f6f-44cd-88c4-aa6d2b9f5715.html`,
+    mark: "KR",
+    keywords: "krisis keuangan gelembung pasar sejarah esai arsip post mortem tulip mania south sea mississippi panic 1907 depresi besar 1929 black monday 1987 savings and loan jepang 1990 krisis asia 1997 rusia argentina yunani zona euro dot com enron worldcom wirecard theranos madoff barings ltcm subprime lehman brothers 2008 archegos silicon valley bank svb mt gox terra luna ftx three arrows celsius federal reserve history bis wajib baca"
+  },
+  {
     title: "Riset LP Gacor di X: Akun Terverifikasi & Bedah Strategi Asli",
     group: "riset",
     site: "16 akun X + 10 wallet on-chain \xB7 Kerangka anti-LARP, bedah strategi Meteora DLMM & EVM",
@@ -415,7 +424,7 @@ const SECTIONS = [
   {
     id: "riset",
     heading: "Buku, Riset & Simulasi Interaktif",
-    caption: "13 halaman khusus: rak buku f15library.com, Daftar Pustaka Memo & Esai Investor Legendaris, Daftar Pustaka Buku Psikologi, Strategi & Pengambilan Keputusan, Daftar Pustaka Kuliah Umum Universitas Gratis, Daftar Pustaka Pidato & Ceramah Klasik Terbaik, riset LP X anti-LARP, analisis chart @buzysqw, @wick_btc, @vinnydif, simulasi harian GENESIS, serta Ensiklopedia Pola Trading Lengkap, Playbook, dan Pemindai Pola Chart."
+    caption: "14 halaman khusus: rak buku f15library.com, Daftar Pustaka Memo & Esai Investor Legendaris, Daftar Pustaka Buku Psikologi, Strategi & Pengambilan Keputusan, Daftar Pustaka Kuliah Umum Universitas Gratis, Daftar Pustaka Pidato & Ceramah Klasik Terbaik, Daftar Pustaka Sejarah Krisis Keuangan & Gelembung Pasar, riset LP X anti-LARP, analisis chart @buzysqw, @wick_btc, @vinnydif, simulasi harian GENESIS, serta Ensiklopedia Pola Trading Lengkap, Playbook, dan Pemindai Pola Chart."
   }
 ];
 function App() {
