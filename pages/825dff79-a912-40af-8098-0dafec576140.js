@@ -378,6 +378,15 @@ const LIBRARIES = [
     keywords: "esai pengambilan keputusan model mental probabilitas bias kognitif rasionalitas berpikir sistem insentif produktivitas fokus psikologi sosial dinamika kelompok farnam street shane parrish scott alexander slate star codex astral codex ten lesswrong eliezer yudkowsky tim urban wait but why derek sivers morgan housel james clear cedric chin commoncog donella meadows leverage points venkatesh rao ribbonfarm gervais principle paul graham inversi first principles second order thinking bayes moloch wajib baca"
   },
   {
+    title: "Daftar Pustaka Surat Pendiri Perusahaan & Memo Internal Legendaris",
+    group: "riset",
+    site: "103 surat pemegang saham, surat pendiri saat IPO & memo internal yang bisa dibaca penuh · Jeff Bezos & Andy Jassy/Amazon, Larry Page & Sergey Brin/Google, Jamie Dimon/JPMorgan, Satya Nadella & Bill Gates/Microsoft, Mark Leonard/Constellation, Elon Musk/Tesla, Steve Jobs, Netflix, Valve, Stripe, Airbnb, Spotify, dan surat IPO pendiri · 6 tema · 30 ★ Wajib Baca · ringkasan & inti surat ID · tautan naskah asli",
+    date: "103 naskah",
+    href: `./pages/a5f1fe64-2052-4592-bb18-da1969f019f0.html`,
+    mark: "SP",
+    keywords: "surat pendiri memo internal legendaris founder letter shareholder letter jeff bezos andy jassy amazon day 1 larry page sergey brin google alphabet owners manual jamie dimon jpmorgan satya nadella microsoft bill gates internet tidal wave trustworthy computing mark leonard constellation software elon musk tesla master plan steve jobs thoughts on flash thoughts on music reed hastings netflix culture valve handbook patrick collison stripe tobi lutke shopify brian chesky airbnb mark zuckerberg meta year of efficiency howard schultz starbucks daniel ek spotify ipo s-1 wajib baca"
+  },
+  {
     title: "Riset LP Gacor di X: Akun Terverifikasi & Bedah Strategi Asli",
     group: "riset",
     site: "16 akun X + 10 wallet on-chain \xB7 Kerangka anti-LARP, bedah strategi Meteora DLMM & EVM",
@@ -469,7 +478,7 @@ const SECTIONS = [
   {
     id: "riset",
     heading: "Buku, Riset & Simulasi Interaktif",
-    caption: "19 halaman khusus: rak buku f15library.com, Daftar Pustaka Memo & Esai Investor Legendaris, Daftar Pustaka Buku Psikologi, Strategi & Pengambilan Keputusan, Daftar Pustaka Kuliah Umum Universitas Gratis, Daftar Pustaka Pidato & Ceramah Klasik Terbaik, Daftar Pustaka Episode Podcast & Wawancara Terbaik, Daftar Pustaka Sejarah Krisis Keuangan & Gelembung Pasar, Daftar Pustaka Esai Trading, Manajemen Risiko & Psikologi Pasar, Daftar Pustaka Esai Panjang Teknologi, AI & Strategi Bisnis, Daftar Pustaka Esai Geopolitik, Ekonomi Makro & Energi, Daftar Pustaka Esai Pengambilan Keputusan & Model Mental, riset LP X anti-LARP, analisis chart @buzysqw, @wick_btc, @vinnydif, simulasi harian GENESIS, serta Ensiklopedia Pola Trading Lengkap, Playbook, dan Pemindai Pola Chart."
+    caption: "20 halaman khusus: rak buku f15library.com, Daftar Pustaka Memo & Esai Investor Legendaris, Daftar Pustaka Surat Pendiri Perusahaan & Memo Internal Legendaris, Daftar Pustaka Buku Psikologi, Strategi & Pengambilan Keputusan, Daftar Pustaka Kuliah Umum Universitas Gratis, Daftar Pustaka Pidato & Ceramah Klasik Terbaik, Daftar Pustaka Episode Podcast & Wawancara Terbaik, Daftar Pustaka Sejarah Krisis Keuangan & Gelembung Pasar, Daftar Pustaka Esai Trading, Manajemen Risiko & Psikologi Pasar, Daftar Pustaka Esai Panjang Teknologi, AI & Strategi Bisnis, Daftar Pustaka Esai Geopolitik, Ekonomi Makro & Energi, Daftar Pustaka Esai Pengambilan Keputusan & Model Mental, riset LP X anti-LARP, analisis chart @buzysqw, @wick_btc, @vinnydif, simulasi harian GENESIS, serta Ensiklopedia Pola Trading Lengkap, Playbook, dan Pemindai Pola Chart."
   }
 ];
 function App() {
