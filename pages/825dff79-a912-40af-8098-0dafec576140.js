@@ -297,6 +297,15 @@ const LIBRARIES = [
     keywords: "memo esai investor legendaris warren buffett surat pemegang saham berkshire howard marks oaktree charlie munger nick sleep nomad terry smith fundsmith morgan housel psychology of money michael mauboussin paul graham ray dalio jeff bezos amazon aswath damodaran seth klarman value investing risiko siklus psikologi alokasi modal compounding kekayaan"
   },
   {
+    title: "Daftar Pustaka Buku Psikologi, Strategi & Pengambilan Keputusan",
+    group: "riset",
+    site: "115 buku klasik & modern \xB7 Psikologi Perilaku, Pengambilan Keputusan, Strategi & Bisnis, Kekuasaan & Sejarah, Persuasi & Negosiasi, Sistem & Model Mental \xB7 sinopsis & pelajaran inti ID",
+    date: "6 kategori",
+    href: `./pages/38bdd223-d796-433d-8d9f-31c36326e3a2.html`,
+    mark: "PS",
+    keywords: "buku psikologi strategi pengambilan keputusan bias kognitif kahneman berpikir cepat lambat kebiasaan atomic habits taleb teori permainan sun tzu seni perang kekuasaan sejarah persuasi negosiasi cialdini model mental berpikir sistem wajib baca"
+  },
+  {
     title: "Riset LP Gacor di X: Akun Terverifikasi & Bedah Strategi Asli",
     group: "riset",
     site: "16 akun X + 10 wallet on-chain \xB7 Kerangka anti-LARP, bedah strategi Meteora DLMM & EVM",
@@ -388,7 +397,7 @@ const SECTIONS = [
   {
     id: "riset",
     heading: "Buku, Riset & Simulasi Interaktif",
-    caption: "10 halaman khusus: rak buku f15library.com, Daftar Pustaka Memo & Esai Investor Legendaris, riset LP X anti-LARP, analisis chart @buzysqw, @wick_btc, @vinnydif, simulasi harian GENESIS, serta Ensiklopedia Pola Trading Lengkap, Playbook, dan Pemindai Pola Chart."
+    caption: "11 halaman khusus: rak buku f15library.com, Daftar Pustaka Memo & Esai Investor Legendaris, Daftar Pustaka Buku Psikologi, Strategi & Pengambilan Keputusan, riset LP X anti-LARP, analisis chart @buzysqw, @wick_btc, @vinnydif, simulasi harian GENESIS, serta Ensiklopedia Pola Trading Lengkap, Playbook, dan Pemindai Pola Chart."
   }
 ];
 function App() {
