@@ -217,7 +217,7 @@ const LIBRARIES = [
   {
     title: "Fanfic Caitlyn \xD7 Vi (AO3)",
     group: "gl",
-    site: "590 cerita \xB7 Top 50 Terpopuler \xB7 Arcane (single-ship & GL-only)",
+    site: "590 cerita \xB7 Top 50 Favorit \xB7 Arcane (fokus Caitlyn/Vi, murni GL)",
     date: "AO3",
     href: `./pages/e8d3addb-7fe9-4026-8afb-be6b48d842bd.html`,
     mark: "CV",
