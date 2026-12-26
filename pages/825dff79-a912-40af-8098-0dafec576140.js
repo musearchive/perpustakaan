@@ -215,6 +215,15 @@ const LIBRARIES = [
     keywords: "daftar pustaka koleksi baihe baihe arsip favorit baihe link novel gl yuri tiongkok 52shuku novelupdates trope acak harian paling tebal paling banyak disukai pencari mirip indonesia"
   },
   {
+    title: "Pemilih Bacaan Sesuai Mood (Koleksi Baihe)",
+    group: "gl",
+    site: "Gacha bacaan dari 10.147 novel Baihe · pilih mood (Manis & Santai, Tegang / Kiamat, Balas Dendam / Bikin Puas, Dunia Hiburan, Kerajaan / Kuno, ABO / Fantasi, Lintas Dunia Cepat), panjang halaman, dan Favorit Baihe Link, lalu acak 3 rekomendasi · sinopsis panjang bahasa Indonesia",
+    date: "Gacha bacaan",
+    href: `https://musearchive.github.io/baihe-arsip/pages/9b2f918e-1695-4569-837d-24fdf5759817.html`,
+    mark: "MD",
+    keywords: "pemilih bacaan sesuai mood gacha bacaan acak rekomendasi mood baihe novel gl manis santai tegang kiamat balas dendam dunia hiburan kerajaan kuno abo fantasi lintas dunia cepat indonesia"
+  },
+  {
     title: "Fanfic Caitlyn \xD7 Vi (AO3)",
     group: "gl",
     site: "590 cerita \xB7 Top 50 Favorit \xB7 Arcane (fokus Caitlyn/Vi, murni GL)",
