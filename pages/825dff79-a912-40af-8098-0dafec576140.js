@@ -306,6 +306,15 @@ const LIBRARIES = [
     keywords: "buku psikologi strategi pengambilan keputusan bias kognitif kahneman berpikir cepat lambat kebiasaan atomic habits taleb teori permainan sun tzu seni perang kekuasaan sejarah persuasi negosiasi cialdini model mental berpikir sistem wajib baca"
   },
   {
+    title: "Daftar Pustaka Kuliah Umum Universitas Gratis (MIT, Stanford, Yale)",
+    group: "riset",
+    site: "100 seri kuliah universitas gratis \xB7 MIT OCW, Open Yale Courses, Stanford, Harvard, NYU Stern, Berkeley \xB7 Keuangan & Teori Permainan, AI & Ilmu Komputer, Psikologi & Neurosains, Sejarah & Filsafat, Matematika & Statistik, Fisika & Sains \xB7 ringkasan silabus ID",
+    date: "100 kuliah",
+    href: `./pages/573ada42-c919-48ec-b020-4dace3110af2.html`,
+    mark: "KU",
+    keywords: "kuliah umum universitas gratis open course ocw mit opencourseware yale stanford harvard nyu stern berkeley damodaran teori permainan game theory ben polak shiller keuangan ekonomi ai machine learning cs229 cs231n cs50 deep learning psikologi sapolsky paul bloom sejarah filsafat keadilan sandel matematika aljabar linear gilbert strang probabilitas fisika walter lewin biologi kuliah terbuka"
+  },
+  {
     title: "Riset LP Gacor di X: Akun Terverifikasi & Bedah Strategi Asli",
     group: "riset",
     site: "16 akun X + 10 wallet on-chain \xB7 Kerangka anti-LARP, bedah strategi Meteora DLMM & EVM",
@@ -397,7 +406,7 @@ const SECTIONS = [
   {
     id: "riset",
     heading: "Buku, Riset & Simulasi Interaktif",
-    caption: "11 halaman khusus: rak buku f15library.com, Daftar Pustaka Memo & Esai Investor Legendaris, Daftar Pustaka Buku Psikologi, Strategi & Pengambilan Keputusan, riset LP X anti-LARP, analisis chart @buzysqw, @wick_btc, @vinnydif, simulasi harian GENESIS, serta Ensiklopedia Pola Trading Lengkap, Playbook, dan Pemindai Pola Chart."
+    caption: "12 halaman khusus: rak buku f15library.com, Daftar Pustaka Memo & Esai Investor Legendaris, Daftar Pustaka Buku Psikologi, Strategi & Pengambilan Keputusan, Daftar Pustaka Kuliah Umum Universitas Gratis, riset LP X anti-LARP, analisis chart @buzysqw, @wick_btc, @vinnydif, simulasi harian GENESIS, serta Ensiklopedia Pola Trading Lengkap, Playbook, dan Pemindai Pola Chart."
   }
 ];
 function App() {
