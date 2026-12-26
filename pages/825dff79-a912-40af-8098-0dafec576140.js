@@ -342,6 +342,15 @@ const LIBRARIES = [
     keywords: "esai trading manajemen risiko psikologi pasar ukuran posisi position sizing trend following momentum volatilitas fat tails tail risk lindung nilai leverage risk parity drawdown likuiditas cliff asness aqr corey hoffstein newfound lyn alden arthur hayes ray dalio bridgewater ed seykota mauboussin taleb man institute ahl verdad gmo kelly criterion timing luck wajib baca",
   },
   {
+    title: "Daftar Pustaka Esai Geopolitik, Ekonomi Makro & Energi",
+    group: "riset",
+    site: "114 esai, analisis & laporan yang bisa dibaca penuh \xB7 Noah Smith, Tomas Pueyo, Adam Tooze, Brian Potter, Lyn Alden, Works in Progress, SemiAnalysis, Brookings, IMF, BIS, Kennan, Mackinder, Dalio \xB7 6 tema \xB7 28 \u2605 Wajib Baca \xB7 ringkasan & inti analisis ID \xB7 tautan naskah asli",
+    date: "114 esai",
+    href: `./pages/53e53e35-ec06-43a7-b45c-be3cc6692b8e.html`,
+    mark: "GE",
+    keywords: "esai geopolitik ekonomi makro energi geopolitic macro noah smith noahpinion lyn alden tomas pueyo uncharted territories adam tooze chartbook brian potter construction physics works in progress semianalysis brookings carnegie csis imf bis our world in data george kennan long telegram mackinder heartland ray dalio changing world order tiongkok china amerika eropa jepang india dolar utang fiskal petrodolar semikonduktor chip tsmc asml kapal industri rantai pasok demografi fertilitas perdagangan negara berkembang wajib baca"
+  },
+  {
     title: "Daftar Pustaka Esai Panjang Teknologi, AI & Strategi Bisnis",
     group: "riset",
     site: "115 esai panjang penting · 30 penulis & pemikir (Paul Graham, Ben Thompson/Stratechery, Marc Andreessen, Patrick McKenzie, Dario Amodei, Andrej Karpathy, Eugene Wei, Joel Spolsky, dll.) · Startup & Pendiri, AI & Masa Depan, Strategi Internet & Platform, Rekayasa Perangkat Lunak, Karier & Produktivitas, Ekonomi Digital · 34 ★ Wajib Baca · ringkasan & inti esai ID · tautan esai asli",
@@ -442,7 +451,7 @@ const SECTIONS = [
   {
     id: "riset",
     heading: "Buku, Riset & Simulasi Interaktif",
-    caption: "16 halaman khusus: rak buku f15library.com, Daftar Pustaka Memo & Esai Investor Legendaris, Daftar Pustaka Buku Psikologi, Strategi & Pengambilan Keputusan, Daftar Pustaka Kuliah Umum Universitas Gratis, Daftar Pustaka Pidato & Ceramah Klasik Terbaik, Daftar Pustaka Sejarah Krisis Keuangan & Gelembung Pasar, Daftar Pustaka Esai Trading, Manajemen Risiko & Psikologi Pasar, Daftar Pustaka Esai Panjang Teknologi, AI & Strategi Bisnis, riset LP X anti-LARP, analisis chart @buzysqw, @wick_btc, @vinnydif, simulasi harian GENESIS, serta Ensiklopedia Pola Trading Lengkap, Playbook, dan Pemindai Pola Chart."
+    caption: "17 halaman khusus: rak buku f15library.com, Daftar Pustaka Memo & Esai Investor Legendaris, Daftar Pustaka Buku Psikologi, Strategi & Pengambilan Keputusan, Daftar Pustaka Kuliah Umum Universitas Gratis, Daftar Pustaka Pidato & Ceramah Klasik Terbaik, Daftar Pustaka Sejarah Krisis Keuangan & Gelembung Pasar, Daftar Pustaka Esai Trading, Manajemen Risiko & Psikologi Pasar, Daftar Pustaka Esai Panjang Teknologi, AI & Strategi Bisnis, Daftar Pustaka Esai Geopolitik, Ekonomi Makro & Energi, riset LP X anti-LARP, analisis chart @buzysqw, @wick_btc, @vinnydif, simulasi harian GENESIS, serta Ensiklopedia Pola Trading Lengkap, Playbook, dan Pemindai Pola Chart."
   }
 ];
 function App() {
